@@ -1,0 +1,57 @@
+{
+  "model": "yolov8s",
+  "precision": "FP16 (quantize=16)",
+  "built_utc": "2026-10-27T13:06:14.716242Z",
+  "build_seconds_including_onnx_export": 456.8,
+  "weights_pt": {
+    "file": "yolov8s.pt",
+    "sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a"
+  },
+  "onnx": {
+    "file": "yolov8s.onnx",
+    "sha256": "b9c1e512bd24b31976186c40b75011644c7cdb61f1c65da0637ee45ac0ab26b3"
+  },
+  "engine": {
+    "file": "yolov8s.engine",
+    "sha256": "4953615e71b84ec2ec65248a9758e8c4c3e5b1114076b6fd65632b10ae2cd1b8",
+    "bytes": 25306111
+  },
+  "export_args_passed": {
+    "format": "engine",
+    "quantize": 16,
+    "batch": 1,
+    "imgsz": 640,
+    "dynamic": false,
+    "simplify": true,
+    "device": 0
+  },
+  "engine_header_args": {
+    "data": null,
+    "batch": 1,
+    "fraction": 1.0,
+    "quantize": 16,
+    "nms": null,
+    "dynamic": false,
+    "simplify": true,
+    "opset": null,
+    "workspace": null
+  },
+  "engine_header_version": "8.4.164",
+  "versions": {
+    "ultralytics": "8.4.164",
+    "tensorrt_python": "10.7.0",
+    "libnvinfer_loaded": [
+      "/usr/lib/aarch64-linux-gnu/libnvinfer.so.10.7.0",
+      "/usr/lib/aarch64-linux-gnu/libnvinfer_plugin.so.10.7.0"
+    ],
+    "torch": "2.10.0",
+    "onnx": "1.22.0",
+    "onnxslim": "0.1.96"
+  },
+  "host_state_at_build": {
+    "L4T": "# R36 (release), REVISION: 4.3, GCID: 38968081, BOARD: generic, EABI: aarch64, DATE: Wed Jan  8 01:49:37 UTC 2025",
+    "nvpmodel": "NV Power Mode: 25W 1 ",
+    "jetson_clocks_show": "SOC family:tegra234  Machine:NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super;Online CPUs: 0-5;cpu0:  Online=1 Governor=schedutil MinFreq=1344000 MaxFreq=1344000 CurrentFreq=1344000 IdleStates: WFI=0 c7=0 ;cpu1:  Online=1 Governor=schedutil MinFreq=1344000 MaxFreq=1344000 CurrentFreq=1344000 IdleStates: WFI=0 c7=0 ;cpu2:  Online=1 Governor=schedutil MinFreq=1344000 MaxFreq=1344000 CurrentFreq=1344000 IdleStates: WFI=0 c7=0 ;cpu3:  Online=1 Governor=schedutil MinFreq=1344000 MaxFreq=1344000 CurrentFreq=1344000 IdleStates: WFI=0 c7=0 ;cpu4:  Online=1 Governor=schedutil MinFreq=1344000 MaxFreq=1344000 CurrentFreq=1344000 IdleStates: WFI=0 c7=0 ;cpu5:  Online=1 Governor=schedutil MinFreq=1344000 MaxFreq=1344000 CurrentFreq=1344000 IdleStates: WFI=0 c7=0 ;GPU MinFreq=918000000 MaxFreq=918000000 CurrentFreq=918000000;Active GPU TPCs: 4;EMC MinFreq=204000000 MaxFreq=3199000000 CurrentFreq=3199000000 FreqOverride=1;FAN Dynamic Speed Control=nvfancontrol hwmon0_pwm1=67;NV Power Mode: 25W;"
+  },
+  "notes": "workspace None = TensorRT auto-allocation; no DLA; no calibration (FP16); batch 1, static 640x640."
+}

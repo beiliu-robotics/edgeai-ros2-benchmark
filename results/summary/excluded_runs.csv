@@ -1,0 +1,164 @@
+tag,round,block,excluded
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r10,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r1,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r2,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r3,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r4,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r5,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r6,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r7,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r8,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8n_640x480_r9,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r10,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r1,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r2,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r3,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r4,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r5,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r6,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r7,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r8,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP3_15W_unlocked_s0_yolov8s_640x480_r9,L1,L1_OP3_15W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r10,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r1,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r2,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r3,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r4,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r5,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r6,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r7,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r8,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8n_640x480_r9,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r10,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r1,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r2,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r3,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r4,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r5,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r6,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r7,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r8,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L1_OP4_25W_unlocked_s0_yolov8s_640x480_r9,L1,L1_OP4_25W_unlocked_s0,"live camera delivered 11.2 Hz (exposure 450), rerun as L1b"
+L2_OP4_25W_unlocked_s1_yolov8n_640x480_r1,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+L2_OP4_25W_unlocked_s1_yolov8n_640x480_r2,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+L2_OP4_25W_unlocked_s1_yolov8n_640x480_r3,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+L2_OP4_25W_unlocked_s1_yolov8n_640x480_r4,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+L2_OP4_25W_unlocked_s1_yolov8n_640x480_r5,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+L2_OP4_25W_unlocked_s1_yolov8s_640x480_r1,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+L2_OP4_25W_unlocked_s1_yolov8s_640x480_r2,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+L2_OP4_25W_unlocked_s1_yolov8s_640x480_r3,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+L2_OP4_25W_unlocked_s1_yolov8s_640x480_r4,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+L2_OP4_25W_unlocked_s1_yolov8s_640x480_r5,L2,L2_OP4_25W_unlocked_s1,"live camera delivered 11.2 Hz (exposure 450), rerun as L2b"
+d1_OP4_25W_unlocked_s0_yolov8n_640x480_r1,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s0_yolov8n_640x480_r2,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s0_yolov8n_640x480_r3,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s0_yolov8n_640x480_r4,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s0_yolov8n_640x480_r5,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s0_yolov8s_640x480_r1,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s0_yolov8s_640x480_r2,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s0_yolov8s_640x480_r3,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s0_yolov8s_640x480_r4,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s0_yolov8s_640x480_r5,d1,d1_OP4_25W_unlocked_s0,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8n_640x480_r1,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8n_640x480_r2,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8n_640x480_r3,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8n_640x480_r4,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8n_640x480_r5,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8s_640x480_r1,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8s_640x480_r2,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8s_640x480_r3,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8s_640x480_r4,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+d1_OP4_25W_unlocked_s1_yolov8s_640x480_r5,d1,d1_OP4_25W_unlocked_s1,"diagnostic round (EMC check), not a formal set"
+L1pb_OP1_ondemand_s0_yolov8n_640x480_r5,L1pb,L1pb_OP1_ondemand_s0,"under-voltage with the harness (OP1 + camera), stopped after 3 runs; rerun as L1pc (latency only)"
+L1pb_OP1_ondemand_s0_yolov8s_640x480_r10,L1pb,L1pb_OP1_ondemand_s0,"under-voltage with the harness (OP1 + camera), stopped after 3 runs; rerun as L1pc (latency only)"
+L1pb_OP1_ondemand_s0_yolov8s_640x480_r6,L1pb,L1pb_OP1_ondemand_s0,"under-voltage with the harness (OP1 + camera), stopped after 3 runs; rerun as L1pc (latency only)"
+c1p_OP1_performance_s1_yolov8n_640x480_r10,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8n_640x480_r1,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8n_640x480_r2,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8n_640x480_r3,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8n_640x480_r4,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8n_640x480_r5,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8n_640x480_r6,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8n_640x480_r7,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8n_640x480_r8,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8n_640x480_r9,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r10,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r1,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r2,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r3,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r4,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r5,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r6,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r7,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r8,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP1_performance_s1_yolov8s_640x480_r9,c1p,c1p_OP1_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r10,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r1,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r2,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r3,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r4,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r5,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r6,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r7,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r8,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8n_640x480_r9,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r10,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r1,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r2,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r3,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r4,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r5,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r6,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r7,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r8,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+c1p_OP2_performance_s1_yolov8s_640x480_r9,c1p,c1p_OP2_performance_s1,power alignment affected by a Mac clock step (+2 s); block rerun as c1pb
+p4_OP2_ondemand_s1_yolov8n_1280x720_r1,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_1280x720_r2,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_1280x720_r3,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_1280x720_r4,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_1280x720_r5,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_1920x1080_r1,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_1920x1080_r2,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_1920x1080_r3,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_1920x1080_r4,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_1920x1080_r5,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_640x480_r1,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_640x480_r2,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_640x480_r3,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_640x480_r4,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8n_640x480_r5,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1280x720_r1,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1280x720_r2,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1280x720_r3,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1280x720_r4,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1280x720_r5,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1920x1080_r1,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1920x1080_r2,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1920x1080_r3,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1920x1080_r4,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_1920x1080_r5,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_640x480_r1,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_640x480_r2,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_640x480_r3,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_640x480_r4,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+p4_OP2_ondemand_s1_yolov8s_640x480_r5,p4,p4_OP2_ondemand_s1,no power data (logger started late); replaced by p4b
+pt1_OP1_perf_s0_yolov8s_640x480_r1,pt1,pt1_OP1_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP1_perf_s0_yolov8s_640x480_r2,pt1,pt1_OP1_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP1_perf_s0_yolov8s_640x480_r3,pt1,pt1_OP1_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP1_perf_s0_yolov8s_640x480_r4,pt1,pt1_OP1_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP1_perf_s0_yolov8s_640x480_r5,pt1,pt1_OP1_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP1_perf_s1_yolov8s_640x480_r1,pt1,pt1_OP1_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP1_perf_s1_yolov8s_640x480_r2,pt1,pt1_OP1_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP1_perf_s1_yolov8s_640x480_r3,pt1,pt1_OP1_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP1_perf_s1_yolov8s_640x480_r4,pt1,pt1_OP1_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP1_perf_s1_yolov8s_640x480_r5,pt1,pt1_OP1_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s0_yolov8s_640x480_r1,pt1,pt1_OP2_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s0_yolov8s_640x480_r2,pt1,pt1_OP2_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s0_yolov8s_640x480_r3,pt1,pt1_OP2_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s0_yolov8s_640x480_r4,pt1,pt1_OP2_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s0_yolov8s_640x480_r5,pt1,pt1_OP2_perf_s0,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s1_yolov8s_640x480_r1,pt1,pt1_OP2_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s1_yolov8s_640x480_r2,pt1,pt1_OP2_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s1_yolov8s_640x480_r3,pt1,pt1_OP2_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s1_yolov8s_640x480_r4,pt1,pt1_OP2_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"
+pt1_OP2_perf_s1_yolov8s_640x480_r5,pt1,pt1_OP2_perf_s1,"RPi5 load trial, latency only, harness not yet accepted"

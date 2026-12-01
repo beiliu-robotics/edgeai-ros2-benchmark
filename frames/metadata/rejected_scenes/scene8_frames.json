@@ -1,0 +1,91 @@
+{
+ "captured_utc": "2026-11-04T17:08:55Z",
+ "device": 0,
+ "settings": {
+  "exposure": 450,
+  "gain": 0,
+  "wb_temp": 3000,
+  "focus": 50,
+  "discarded_frames": 30
+ },
+ "frames": [
+  {
+   "file": "scene8_640x480.png",
+   "width": 640,
+   "height": 480,
+   "fourcc": "YUYV",
+   "v4l2_ctrls_readback": {
+    "auto_exposure": 1,
+    "exposure_time_absolute": 450,
+    "exposure_dynamic_framerate": 0,
+    "gain": 0,
+    "white_balance_automatic": 0,
+    "white_balance_temperature": 3000,
+    "focus_automatic_continuous": 0,
+    "focus_absolute": 50
+   },
+   "stats": {
+    "mean_gray": 140.0,
+    "pct_saturated": 0.44,
+    "pct_black": 0.0,
+    "frame_to_frame_mean_abs_diff": 1.12,
+    "read_rate_fps": 19.14,
+    "sharpness_lapvar": 98.1
+   },
+   "sha256": "65ef79c78ef17d50afe86a5ead49711c0ce07f43f35c409ab648c2b912705484",
+   "bytes": 423123
+  },
+  {
+   "file": "scene8_1280x720.png",
+   "width": 1280,
+   "height": 720,
+   "fourcc": "YUYV",
+   "v4l2_ctrls_readback": {
+    "auto_exposure": 1,
+    "exposure_time_absolute": 450,
+    "exposure_dynamic_framerate": 0,
+    "gain": 0,
+    "white_balance_automatic": 0,
+    "white_balance_temperature": 3000,
+    "focus_automatic_continuous": 0,
+    "focus_absolute": 50
+   },
+   "stats": {
+    "mean_gray": 137.3,
+    "pct_saturated": 0.38,
+    "pct_black": 0.1,
+    "frame_to_frame_mean_abs_diff": 1.41,
+    "read_rate_fps": 9.89,
+    "sharpness_lapvar": 335.1
+   },
+   "sha256": "cb1c570c713bf14f5fae29d4f5e2f85b5aef387985f39f09728f3d8b38f0bb0c",
+   "bytes": 1211920
+  },
+  {
+   "file": "scene8_1920x1080.png",
+   "width": 1920,
+   "height": 1080,
+   "fourcc": "YUYV",
+   "v4l2_ctrls_readback": {
+    "auto_exposure": 1,
+    "exposure_time_absolute": 450,
+    "exposure_dynamic_framerate": 0,
+    "gain": 0,
+    "white_balance_automatic": 0,
+    "white_balance_temperature": 3000,
+    "focus_automatic_continuous": 0,
+    "focus_absolute": 50
+   },
+   "stats": {
+    "mean_gray": 136.8,
+    "pct_saturated": 0.35,
+    "pct_black": 0.1,
+    "frame_to_frame_mean_abs_diff": 1.41,
+    "read_rate_fps": 5.17,
+    "sharpness_lapvar": 108.3
+   },
+   "sha256": "300502f9d0e71826553586a621becd9ff3c8f528d5a16050c8274518bd7df924",
+   "bytes": 2386760
+  }
+ ]
+}

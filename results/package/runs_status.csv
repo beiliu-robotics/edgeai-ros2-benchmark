@@ -1,0 +1,140 @@
+plan_set,domain,dataset,op,model,res,stress,cadence,clocks,planned_runs,used_runs,rounds,excluded_runs,excluded_rounds,status,reason
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,1280x720,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,1280x720,1,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,1920x1080,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,1920x1080,1,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,640x480,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,640x480,1,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,1280x720,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,1280x720,1,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,1920x1080,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,1920x1080,1,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,640x480,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,640x480,1,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP2,yolov8n,1280x720,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP2,yolov8n,1280x720,1,,default,30.0,30,p1 p2 p3 p4b p5 p6,5,p4,OK,excluded runs replaced by a rerun
+"Main matrix, other cases",D3,D3_main,OP2,yolov8n,1920x1080,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP2,yolov8n,1920x1080,1,,default,30.0,30,p1 p2 p3 p4b p5 p6,5,p4,OK,excluded runs replaced by a rerun
+"Main matrix, other cases",D3,D3_main,OP2,yolov8n,640x480,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP2,yolov8n,640x480,1,,default,30.0,30,p1 p2 p3 p4b p5 p6,5,p4,OK,excluded runs replaced by a rerun
+"Main matrix, other cases",D3,D3_main,OP2,yolov8s,1280x720,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP2,yolov8s,1280x720,1,,default,30.0,30,p1 p2 p3 p4b p5 p6,5,p4,OK,excluded runs replaced by a rerun
+"Main matrix, other cases",D3,D3_main,OP2,yolov8s,1920x1080,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP2,yolov8s,1920x1080,1,,default,30.0,30,p1 p2 p3 p4b p5 p6,5,p4,OK,excluded runs replaced by a rerun
+"Main matrix, other cases",D3,D3_main,OP2,yolov8s,640x480,0,,default,10.0,10,p1 p2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP2,yolov8s,640x480,1,,default,30.0,30,p1 p2 p3 p4b p5 p6,5,p4,OK,excluded runs replaced by a rerun
+"Main matrix, other cases",D3,D3_main,OP3,yolov8n,1280x720,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP3,yolov8n,1280x720,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP3,yolov8n,1920x1080,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP3,yolov8n,1920x1080,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP3,yolov8n,640x480,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP3,yolov8n,640x480,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP3,yolov8s,1280x720,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP3,yolov8s,1280x720,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP3,yolov8s,1920x1080,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP3,yolov8s,1920x1080,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP3,yolov8s,640x480,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP3,yolov8s,640x480,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP4,yolov8n,1280x720,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP4,yolov8n,1280x720,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP4,yolov8n,1920x1080,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP4,yolov8n,1920x1080,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP4,yolov8n,640x480,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP4,yolov8n,640x480,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP4,yolov8s,1280x720,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP4,yolov8s,1280x720,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP4,yolov8s,1920x1080,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP4,yolov8s,1920x1080,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+"Main matrix, other cases",D3,D3_main,OP4,yolov8s,640x480,0,,default,10.0,10,m1 m2,0,,OK,
+"Main matrix, key cases",D3,D3_main,OP4,yolov8s,640x480,1,,default,30.0,30,m1 m2 m3 m4 m5 m6,0,,OK,
+Locked-clock control,D3,D3_locked,OP1,yolov8n,640x480,0,,locked,10.0,10,c1p,0,,OK,
+Locked-clock control,D3,D3_locked,OP1,yolov8n,640x480,1,,locked,10.0,10,c1pb,10,c1p,OK,excluded runs replaced by a rerun
+Locked-clock control,D3,D3_locked,OP1,yolov8s,640x480,0,,locked,10.0,10,c1p,0,,OK,
+Locked-clock control,D3,D3_locked,OP1,yolov8s,640x480,1,,locked,10.0,10,c1pb,10,c1p,OK,excluded runs replaced by a rerun
+Locked-clock control,D3,D3_locked,OP2,yolov8n,640x480,0,,locked,10.0,10,c1p,0,,OK,
+Locked-clock control,D3,D3_locked,OP2,yolov8n,640x480,1,,locked,10.0,10,c1pb,10,c1p,OK,excluded runs replaced by a rerun
+Locked-clock control,D3,D3_locked,OP2,yolov8s,640x480,0,,locked,10.0,10,c1p,0,,OK,
+Locked-clock control,D3,D3_locked,OP2,yolov8s,640x480,1,,locked,10.0,10,c1pb,10,c1p,OK,excluded runs replaced by a rerun
+Locked-clock control,D3,D3_locked,OP3,yolov8n,640x480,0,,locked,10.0,10,c1,0,,OK,
+Locked-clock control,D3,D3_locked,OP3,yolov8n,640x480,1,,locked,10.0,10,c1,0,,OK,
+Locked-clock control,D3,D3_locked,OP3,yolov8s,640x480,0,,locked,10.0,10,c1,0,,OK,
+Locked-clock control,D3,D3_locked,OP3,yolov8s,640x480,1,,locked,10.0,10,c1,0,,OK,
+Locked-clock control,D3,D3_locked,OP4,yolov8n,640x480,0,,locked,10.0,10,c1,0,,OK,
+Locked-clock control,D3,D3_locked,OP4,yolov8n,640x480,1,,locked,10.0,10,c1,0,,OK,
+Locked-clock control,D3,D3_locked,OP4,yolov8s,640x480,0,,locked,10.0,10,c1,0,,OK,
+Locked-clock control,D3,D3_locked,OP4,yolov8s,640x480,1,,locked,10.0,10,c1,0,,OK,
+Live-camera reference,D3,live,OP1,yolov8n,640x480,0,,default,10.0,10,L1pc,1,L1pb,OK,excluded runs replaced by a rerun
+Live-camera reference,D3,live,OP1,yolov8s,640x480,0,,default,10.0,10,L1pc,2,L1pb,OK,excluded runs replaced by a rerun
+Live-camera reference,D3,live,OP2,yolov8n,640x480,0,,default,10.0,10,L1pa,0,,OK,
+Live-camera reference,D3,live,OP2,yolov8s,640x480,0,,default,10.0,10,L1pa,0,,OK,
+Live-camera reference,D3,live,OP3,yolov8n,640x480,0,,default,10.0,10,L1b,10,L1,OK,excluded runs replaced by a rerun
+Live-camera reference,D3,live,OP3,yolov8s,640x480,0,,default,10.0,10,L1b,10,L1,OK,excluded runs replaced by a rerun
+Live-camera reference,D3,live,OP4,yolov8n,640x480,0,,default,10.0,10,L1b,10,L1,OK,excluded runs replaced by a rerun
+Live-camera reference,D3,live,OP4,yolov8s,640x480,0,,default,10.0,10,L1b,10,L1,OK,excluded runs replaced by a rerun
+Live camera + load check,D3,live_load,OP2,yolov8n,640x480,1,,default,5.0,5,L2p,0,,OK,
+Live camera + load check,D3,live_load,OP2,yolov8s,640x480,1,,default,5.0,5,L2p,0,,OK,
+Live camera + load check,D3,live_load,OP4,yolov8n,640x480,1,,default,5.0,5,L2b,5,L2,OK,excluded runs replaced by a rerun
+Live camera + load check,D3,live_load,OP4,yolov8s,640x480,1,,default,5.0,5,L2b,5,L2,OK,excluded runs replaced by a rerun
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,1280x720,0,cont,default,3.0,5,d2p1,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,1280x720,0,gap,default,3.0,0,,0,,NOT_RUN,"OP1 D2 run with cont cadence only (author decision 2026-11-11: one OP1 call takes about 0.4 s, longer than the 1/15 s tick, so gap would equal cont)"
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,1920x1080,0,cont,default,3.0,5,d2p1,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,1920x1080,0,gap,default,3.0,0,,0,,NOT_RUN,"OP1 D2 run with cont cadence only (author decision 2026-11-11: one OP1 call takes about 0.4 s, longer than the 1/15 s tick, so gap would equal cont)"
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,640x480,0,cont,default,3.0,5,d2p1,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,640x480,0,gap,default,3.0,0,,0,,NOT_RUN,"OP1 D2 run with cont cadence only (author decision 2026-11-11: one OP1 call takes about 0.4 s, longer than the 1/15 s tick, so gap would equal cont)"
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,1280x720,0,cont,default,3.0,5,d2p1,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,1280x720,0,gap,default,3.0,0,,0,,NOT_RUN,"OP1 D2 run with cont cadence only (author decision 2026-11-11: one OP1 call takes about 0.4 s, longer than the 1/15 s tick, so gap would equal cont)"
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,1920x1080,0,cont,default,3.0,5,d2p1,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,1920x1080,0,gap,default,3.0,0,,0,,NOT_RUN,"OP1 D2 run with cont cadence only (author decision 2026-11-11: one OP1 call takes about 0.4 s, longer than the 1/15 s tick, so gap would equal cont)"
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,640x480,0,cont,default,3.0,5,d2p1,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,640x480,0,gap,default,3.0,0,,0,,NOT_RUN,"OP1 D2 run with cont cadence only (author decision 2026-11-11: one OP1 call takes about 0.4 s, longer than the 1/15 s tick, so gap would equal cont)"
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,1280x720,0,cont,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,1280x720,0,gap,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,1920x1080,0,cont,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,1920x1080,0,gap,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,640x480,0,cont,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,640x480,0,gap,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,1280x720,0,cont,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,1280x720,0,gap,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,1920x1080,0,cont,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,1920x1080,0,gap,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,640x480,0,cont,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,640x480,0,gap,default,3.0,5,d2p,0,,MORE_RUNS,D2 RPi5 run with 5 runs per configuration like the Jetson (planned 3)
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,1280x720,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,1280x720,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,1920x1080,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,1920x1080,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,640x480,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,640x480,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,1280x720,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,1280x720,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,1920x1080,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,1920x1080,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,640x480,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,640x480,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,1280x720,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,1280x720,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,1920x1080,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,1920x1080,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,640x480,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,640x480,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,1280x720,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,1280x720,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,1920x1080,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,1920x1080,0,gap,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,640x480,0,cont,default,5.0,5,d2j,0,,OK,
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,640x480,0,gap,default,5.0,5,d2j,0,,OK,
+,,D1,OP2,dds,1280x720,0,,default,,5,d1p,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP2,dds,1920x1080,0,,default,,5,d1p,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP2,dds,640x480,0,,default,,5,d1p,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP2,dds,64B,0,,default,,5,d1p,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP2,dds,64KB,0,,default,,5,d1p,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP3,dds,1280x720,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP3,dds,1920x1080,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP3,dds,640x480,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP3,dds,64B,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP3,dds,64KB,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP4,dds,1280x720,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP4,dds,1920x1080,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP4,dds,640x480,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP4,dds,64B,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')
+,,D1,OP4,dds,64KB,0,,default,,5,d1j,0,,NOT_PLANNED,D1 had no run counts in Table 4.6 ('?')

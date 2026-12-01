@@ -1,0 +1,119 @@
+f4006441d6fd8801e50c5c4499395865016ffd022e5da21a365633402e7d9f88  ./ab_hailo.sh
+a29800b4e1af6e9a4b279f762685e01917ac60c4b2460085fbf660d5ec29811a  ./ab_test.sh
+b3ca34e75894634254d883e76fdaa6f0bb091cd32e9b77fdafc2de6408b1bfd0  work/build_rpi5.log
+af9c9d50b79c8ff00e7d04ad5518d69c9cf39563a71621803475be58c2b5d279  work/frames/scene10b_check_cpu_yolov8n.json
+8c056f3cd9ed1eceea54b219efe3fe0bec03c3f441e28900df8a3b549d385562  work/frames/scene10b_check_cpu_yolov8s.json
+2beed06219313a5587da23db0ac2b0b0de7335c3b89b338aa194f65bc3245e5a  work/frames/scene10b_check_hailo_yolov8n.json
+469e1624599a13bd9410abbb262e08f38cdaf3e0aa9a0363a1bd149814bd69aa  work/frames/scene10b_check_hailo_yolov8s.json
+0f7dae4048fd2c5dfb931fb841b3009b34a736b0b68beb3c9fae37d2339a2f20  work/frames/scene10b_check_jetson_yolov8n.json
+2ba2ee89831c509d25f83596c0b883179217377a5b0185097f21b3f8c641769b  work/frames/scene10b_check_jetson_yolov8s.json
+4090c12cae24dccd3792ede32efe17e11bc40f721cb79c7f0bf8862805d5f428  work/frames/scene10b_derived.json
+06af3a452016390389ab087ebc8eb447671c33f653e1751ae8938eef7c037112  work/frames/scene7b_check_cpu_yolov8s.json
+d025a53e541fa35de5f7c5b1b62e68e2f99868baa80f8589f316537051240a04  work/frames/scene7b_check_hailo_yolov8n.json
+5a840c8dba095b970c154d329bfd94371855c1faf98b545d64dc7a61452f5aec  work/frames/scene7b_check_hailo_yolov8s.json
+0e52fa2f6edaa17175c4642ea4f297ac13f95042860d9fcc0777dd7fa367d247  work/frames/scene7b_check_jetson_yolov8n.json
+345ec9ba07ed4570789673162467d3acdf01a1c6d9bfed67fe17851477c45b1d  work/frames/scene7b_check_jetson_yolov8s.json
+7e0471acc3b8d197dc1fddbd19986bec774e4847448bffabf9c2e7e2291d46a8  work/frames/scene7b_derived.json
+94845404396f8276cd167159034e337d49eb15427adf42eed96638844f3e438d  work/frames/scene9b_check_hailo_yolov8n.json
+62ed73cbc28405a075806c4e482c3033d572551e982c38bcd1eecc711158de9a  work/frames/scene9b_check_hailo_yolov8s.json
+746f4ccd39085f823c113d9fbae8d03d0c7423ce2ab574ff5415a86e28ae61e2  work/frames/scene9b_check_jetson_yolov8n.json
+040c360167f1b8829a5664babcafcb9419b68dffe374e8daa29b853d1913e83d  work/frames/scene9b_check_jetson_yolov8s.json
+f1ebd7b9b914e6415712519c3c30915f8baf752993da17dae72870c18f647db9  work/frames/scene9b_derived.json
+a138daa83a34435c3a5567b98d6c9e64e9a19c6b30ac3af93a7273233e578aeb  work/hailort/build/buildtests.sh
+f4b2e13416b69c652992d41fc444036af8cdb11c1ca8beca8d8eb4caae283f8c  work/hailort/build/check.sh
+c152975833a34eb819aada8db155c13bed4dd98c2e76b420727e32cf46b8eafb  work/hailort/build/debug.sh
+381610eec74d4eee6ea180583181c8e92e717c9a5f79e730ce840adf565d3d47  work/hailort/build/release.sh
+ad47f54739da013d80502223b9cefe8551686210dec7f6a5ceae45682d21ded7  work/pipeline/Dockerfile.jetson
+140cd57a79c4475fae9f1da58a0d86887a04c23d4b593f4d98830c7ad022e63b  work/pipeline/Dockerfile.rpi5
+0740dbb5371a740f1af414ecdf2537c1943f1cec5d124b7d8c3cc867c7ec7c11  work/pipeline/analyze_run.py
+e847b1f82ca6f2ac599d8659aa2b510608640325c0080ee4a9b8571da5f502b7  work/pipeline/bak_v5/runner_rpi5.sh
+eea8887b10ba50f3985a4929500efeff13886442873f9d68e7a127a73512ce09  work/pipeline/batch_rpi5.sh
+47f772fc0f4acb390e66003573126040ca241983493f543d45bc6cdcc0ce4c73  work/pipeline/bench_infer.py
+afc0e5dd8a0fe68c05ad5400f00a2d7b4b1c04ae075bcaf8223855937a128421  work/pipeline/calib_load.sh
+871dbdf96ab556cba5d74b18bbd5bfe879673d8aa9ef297e653b547972b0c804  work/pipeline/camera_node.py
+8783aee4c455d6fc2b74c4270eb02db64915d3a6b2c73fdac34c404f4c3ea1c8  work/pipeline/chain_rpi5.sh
+64b363b2afe4515e8d236abfc6a67afb123cfc632957786712f30f0ce045782d  work/pipeline/check_crosstalk.py
+51147c899fa873d7ed7492413e6f6f16f5926b501b24057a047117572176f81d  work/pipeline/coco_infer.py
+1cfb426b91d0fb6343825df41b2fc65240fa3fe31147ba8ebd30b45b09499afc  work/pipeline/common.py
+2dd9d2152501f8080aa5f3fe7610be7a590778cf0cda5a6481bcd8b85a813b6b  work/pipeline/control_node.py
+d91381303cd250d0c7cc78159d379f4eb54e6b214cb20475b015e6cc7a9e8e73  work/pipeline/core_probe.py
+676eb068cef095342de04a9e3eda8451d90258e99e440822cf0dbf2ddd37deae  work/pipeline/dds_probe.py
+c91cc465d2a40d9f0e8144dc733319d8480b21dad7164a8830c1025391ffa4bb  work/pipeline/decision_node.py
+d1bafb5ab6d89317e39265e7fd3d15cfc8844790f0905cd93e6a8818b51ac156  work/pipeline/derive_frames.py
+804e7aaa2fef87ddec7548599ec6c5989a75e746b91a5caea273f8f6a247b25d  work/pipeline/frame_check.py
+e139bafad8163a69cecd3bc9ef4da3109b5c49c7725d0cebd70ec8136fa49ba7  work/pipeline/freq_logger.py
+ee34365482d97fbae5c584a1ae84b7f91b38c3c076c72882a8d7112751f38b99  work/pipeline/freq_summary.py
+68f7dfd86f0a6349b66f53ac0093482706fd9d2e6fc0c52974932e7cb75be215  work/pipeline/go_round_rpi5.sh
+880b27fe1d9e30c81ce0308b56e83a1033b4f7d721a2b9d3d7be729948159bc0  work/pipeline/hailo_backend.py
+d48bf36c802521805c9617ef4931dfb50783499227270d531abae69bfe91602b  work/pipeline/hailo_selftest.py
+4e56b007bb7d3a95fb7ab881c1f236cb5de3033904bf18f4097f74a4275ed36a  work/pipeline/live_check.py
+dac562d3f01c97189b3dccbc730e7591dec1b72a34d6ffbf2d378fa9ca67a0fa  work/pipeline/ort_threads.py
+a0cd0c1cd77249b894ec75e388db6e5c5bd49e2e5e29c40588831daf484b7f68  work/pipeline/perception_node.py
+1a3dee817c76437791d0b9186bcde3cac1f0a9382c5629ce06a63e73732372af  work/pipeline/round_rpi5.sh
+43abcdebdc0873d93385116b7a9823ff82063670bab8e843359e793d451e2e32  work/pipeline/run_pipeline.py
+37e4c4ddea513c017ac679a52582490ac00d3e7fa7b87a9438235b20cd61015d  work/pipeline/runner_rpi5.sh
+4cedef340e34c5e8f1cab66dcee2040461fc157d8eb6fd33d0709cc3c13af44e  work/pipeline/summarize_runs.py
+6d05a71a372f579552d59e6dc8646e3ba5c09bc7c4feb166977c43f5fdc9c28a  work/pipeline/trial_rpi5.sh
+871dbdf96ab556cba5d74b18bbd5bfe879673d8aa9ef297e653b547972b0c804  work/pipeline_from_jetson/camera_node.py
+43abcdebdc0873d93385116b7a9823ff82063670bab8e843359e793d451e2e32  work/pipeline_from_jetson/run_pipeline.py
+140cd57a79c4475fae9f1da58a0d86887a04c23d4b593f4d98830c7ad022e63b  work/rpi5-image/Dockerfile
+---
+./ab_hailo.sh|1850|2026-11-04 10:46:14.842540022 +0200
+./ab_test.sh|1535|2026-11-02 22:37:17.876202315 +0200
+work/build_rpi5.log|28574|2026-10-22 13:35:11.381446326 +0300
+work/frames/scene10b_check_cpu_yolov8n.json|1769|2026-11-04 21:08:05.817534178 +0200
+work/frames/scene10b_check_cpu_yolov8s.json|1748|2026-11-04 21:07:58.148919456 +0200
+work/frames/scene10b_check_hailo_yolov8n.json|1805|2026-11-04 21:08:00.493412860 +0200
+work/frames/scene10b_check_hailo_yolov8s.json|1800|2026-11-04 21:07:47.621680032 +0200
+work/frames/scene10b_check_jetson_yolov8n.json|1458|2026-11-04 21:07:12.585956731 +0200
+work/frames/scene10b_check_jetson_yolov8s.json|1480|2026-11-04 21:07:12.597956636 +0200
+work/frames/scene10b_derived.json|916|2026-11-04 21:07:12.613956508 +0200
+work/frames/scene7b_check_cpu_yolov8s.json|1327|2026-11-04 14:11:09.344873933 +0200
+work/frames/scene7b_check_hailo_yolov8n.json|1342|2026-11-04 14:11:11.877750379 +0200
+work/frames/scene7b_check_hailo_yolov8s.json|1336|2026-11-04 14:10:59.590120793 +0200
+work/frames/scene7b_check_jetson_yolov8n.json|1136|2026-11-04 14:10:40.885001698 +0200
+work/frames/scene7b_check_jetson_yolov8s.json|1124|2026-11-04 14:10:40.901001568 +0200
+work/frames/scene7b_derived.json|912|2026-11-04 14:10:40.913001471 +0200
+work/frames/scene9b_check_hailo_yolov8n.json|2049|2026-11-04 19:21:03.601428311 +0200
+work/frames/scene9b_check_hailo_yolov8s.json|1799|2026-11-04 19:21:01.890630570 +0200
+work/frames/scene9b_check_jetson_yolov8n.json|1464|2026-11-04 19:20:42.598714760 +0200
+work/frames/scene9b_check_jetson_yolov8s.json|1473|2026-11-04 19:20:42.614714688 +0200
+work/frames/scene9b_derived.json|912|2026-11-04 19:20:42.626714635 +0200
+work/hailort/build/buildtests.sh|523|2026-10-22 12:29:49.908300507 +0300
+work/hailort/build/check.sh|670|2026-10-22 12:29:49.908399394 +0300
+work/hailort/build/debug.sh|44|2026-10-22 12:29:49.908433635 +0300
+work/hailort/build/release.sh|46|2026-10-22 12:29:49.908493541 +0300
+work/pipeline/Dockerfile.jetson|1009|2026-10-20 11:56:58.000000000 +0300
+work/pipeline/Dockerfile.rpi5|2207|2026-10-22 13:46:49.000000000 +0300
+work/pipeline/analyze_run.py|7253|2026-10-23 00:07:56.343546745 +0300
+work/pipeline/bak_v5/runner_rpi5.sh|5551|2026-11-12 22:02:51.596847900 +0200
+work/pipeline/batch_rpi5.sh|3213|2026-10-23 11:17:18.914186000 +0300
+work/pipeline/bench_infer.py|6067|2026-11-12 22:02:52.871376320 +0200
+work/pipeline/calib_load.sh|1121|2026-11-12 22:02:52.875376314 +0200
+work/pipeline/camera_node.py|7851|2026-10-28 07:56:41.546333372 +0200
+work/pipeline/chain_rpi5.sh|2944|2026-11-13 10:19:32.556242849 +0200
+work/pipeline/check_crosstalk.py|2151|2026-10-23 11:07:49.811358907 +0300
+work/pipeline/coco_infer.py|4621|2026-11-13 16:50:28.417328928 +0200
+work/pipeline/common.py|2472|2026-10-20 11:55:48.000000000 +0300
+work/pipeline/control_node.py|2140|2026-10-20 11:55:48.000000000 +0300
+work/pipeline/core_probe.py|3677|2026-10-23 00:01:21.416476390 +0300
+work/pipeline/dds_probe.py|7567|2026-11-12 22:02:52.903376276 +0200
+work/pipeline/decision_node.py|2289|2026-10-20 11:55:48.000000000 +0300
+work/pipeline/derive_frames.py|3118|2026-11-04 12:21:04.264039970 +0200
+work/pipeline/frame_check.py|5324|2026-11-04 12:21:04.252040066 +0200
+work/pipeline/freq_logger.py|6170|2026-10-23 00:07:25.132233207 +0300
+work/pipeline/freq_summary.py|2140|2026-11-12 22:11:08.958832162 +0200
+work/pipeline/go_round_rpi5.sh|938|2026-11-12 22:02:52.931376237 +0200
+work/pipeline/hailo_backend.py|5056|2026-10-22 13:39:41.000000000 +0300
+work/pipeline/hailo_selftest.py|2566|2026-10-22 12:30:25.000000000 +0300
+work/pipeline/live_check.py|2919|2026-11-12 22:11:04.242835691 +0200
+work/pipeline/ort_threads.py|2279|2026-10-23 00:22:51.420672413 +0300
+work/pipeline/perception_node.py|5573|2026-10-22 13:39:41.000000000 +0300
+work/pipeline/round_rpi5.sh|2765|2026-11-12 22:02:52.939376226 +0200
+work/pipeline/run_pipeline.py|10042|2026-10-28 07:56:41.546216411 +0200
+work/pipeline/runner_rpi5.sh|8767|2026-11-12 22:02:52.955376204 +0200
+work/pipeline/summarize_runs.py|4684|2026-10-23 09:10:11.799643745 +0300
+work/pipeline/trial_rpi5.sh|836|2026-11-05 14:21:37.775764036 +0200
+work/pipeline_from_jetson/camera_node.py|7851|2026-10-28 07:56:24.156297689 +0200
+work/pipeline_from_jetson/run_pipeline.py|10042|2026-10-28 07:56:31.136280950 +0200
+work/rpi5-image/Dockerfile|2207|2026-10-22 13:52:48.630646183 +0300

@@ -1,0 +1,344 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.92kB done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/ros:humble-ros-base
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 resolve docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963 0.1s done
+#5 ...
+
+#4 [internal] load build context
+#4 transferring context: 13.72MB 0.2s done
+#4 DONE 0.3s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 DONE 0.7s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 extracting sha256:2908c4fa36d87b4ba1206721a9efe744e0e9b35d1437148222276c744aa6efa0
+#5 extracting sha256:2908c4fa36d87b4ba1206721a9efe744e0e9b35d1437148222276c744aa6efa0 0.6s done
+#5 DONE 1.3s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 extracting sha256:ade8b0f02839ba9ff322ac84eef7adc86edaa48ede77cf7208c2232db8f75033
+#5 extracting sha256:ade8b0f02839ba9ff322ac84eef7adc86edaa48ede77cf7208c2232db8f75033 0.2s done
+#5 DONE 1.5s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 extracting sha256:d018904a4a6301015a0eaedd3eba643bfabc578e649d522b2e0d71a33c479e4b
+#5 extracting sha256:d018904a4a6301015a0eaedd3eba643bfabc578e649d522b2e0d71a33c479e4b 0.2s done
+#5 DONE 1.7s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 extracting sha256:eb3045688293f0dfe1281c9a23307a570058ad90223852811eca6af5a0cdac36 0.0s done
+#5 extracting sha256:7d48401550df9f6fb751752a283dae32886ef4178173e1c4e4c9d5787df7c8b0
+#5 extracting sha256:7d48401550df9f6fb751752a283dae32886ef4178173e1c4e4c9d5787df7c8b0 3.4s done
+#5 DONE 5.1s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 extracting sha256:113b50c487bbd3f2794cb35423fbfe39a273708fe612fc4f0ee0dd649ac9df30
+#5 extracting sha256:113b50c487bbd3f2794cb35423fbfe39a273708fe612fc4f0ee0dd649ac9df30 1.5s done
+#5 DONE 6.6s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 extracting sha256:1b2f3ee9bb9f63be959c20771457b01abd2cfb572346ea6908c6390ccad5c8df
+#5 extracting sha256:1b2f3ee9bb9f63be959c20771457b01abd2cfb572346ea6908c6390ccad5c8df 2.4s done
+#5 DONE 9.0s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 extracting sha256:c95136dccec446e226591ee2bad2c4a31846663aadafa9977419858b58d722f6
+#5 extracting sha256:c95136dccec446e226591ee2bad2c4a31846663aadafa9977419858b58d722f6 2.3s done
+#5 DONE 11.3s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 extracting sha256:cdf1eafcc3fc662c1c61b6ef4d88e2c858d044cbadc96069aa5bda355eea200c
+#5 extracting sha256:cdf1eafcc3fc662c1c61b6ef4d88e2c858d044cbadc96069aa5bda355eea200c 0.9s done
+#5 DONE 12.3s
+
+#5 [1/9] FROM docker.io/library/ros:humble-ros-base@sha256:566b87e6dfc48392189a9c32e594e84060fa9948de93b04e536f39475a1f6963
+#5 extracting sha256:f1da8a308b537eb93d4c5bce7518c606f6fd558db5fd28e3c0151d2036f06ac7
+#5 extracting sha256:f1da8a308b537eb93d4c5bce7518c606f6fd558db5fd28e3c0151d2036f06ac7 1.1s done
+#5 DONE 13.3s
+
+#6 [2/9] RUN apt-get update && apt-get install -y --no-install-recommends python3-pip v4l-utils &&     rm -rf /var/lib/apt/lists/*
+#6 0.542 Get:1 http://ports.ubuntu.com/ubuntu-ports jammy InRelease [270 kB]
+#6 0.840 Get:2 http://packages.ros.org/ros2/ubuntu jammy InRelease [4682 B]
+#6 0.994 Get:3 http://packages.ros.org/ros2/ubuntu jammy/main Sources [1900 kB]
+#6 1.222 Get:4 http://ports.ubuntu.com/ubuntu-ports jammy-updates InRelease [128 kB]
+#6 1.388 Get:5 http://ports.ubuntu.com/ubuntu-ports jammy-backports InRelease [127 kB]
+#6 1.551 Get:6 http://ports.ubuntu.com/ubuntu-ports jammy-security InRelease [129 kB]
+#6 1.735 Get:7 http://ports.ubuntu.com/ubuntu-ports jammy/main arm64 Packages [1758 kB]
+#6 1.964 Get:8 http://packages.ros.org/ros2/ubuntu jammy/main arm64 Packages [1823 kB]
+#6 2.144 Get:9 http://ports.ubuntu.com/ubuntu-ports jammy/multiverse arm64 Packages [224 kB]
+#6 2.170 Get:10 http://ports.ubuntu.com/ubuntu-ports jammy/restricted arm64 Packages [24.2 kB]
+#6 2.180 Get:11 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 Packages [17.2 MB]
+#6 2.996 Get:12 http://ports.ubuntu.com/ubuntu-ports jammy-updates/restricted arm64 Packages [8359 kB]
+#6 3.264 Get:13 http://ports.ubuntu.com/ubuntu-ports jammy-updates/multiverse arm64 Packages [81.6 kB]
+#6 3.288 Get:14 http://ports.ubuntu.com/ubuntu-ports jammy-updates/main arm64 Packages [4567 kB]
+#6 3.357 Get:15 http://ports.ubuntu.com/ubuntu-ports jammy-updates/universe arm64 Packages [1717 kB]
+#6 3.366 Get:16 http://ports.ubuntu.com/ubuntu-ports jammy-backports/universe arm64 Packages [33.7 kB]
+#6 3.388 Get:17 http://ports.ubuntu.com/ubuntu-ports jammy-backports/main arm64 Packages [82.5 kB]
+#6 3.661 Get:18 http://ports.ubuntu.com/ubuntu-ports jammy-security/restricted arm64 Packages [8061 kB]
+#6 4.126 Get:19 http://ports.ubuntu.com/ubuntu-ports jammy-security/main arm64 Packages [4253 kB]
+#6 4.259 Get:20 http://ports.ubuntu.com/ubuntu-ports jammy-security/universe arm64 Packages [1421 kB]
+#6 4.266 Get:21 http://ports.ubuntu.com/ubuntu-ports jammy-security/multiverse arm64 Packages [75.6 kB]
+#6 4.990 Fetched 52.2 MB in 5s (11.0 MB/s)
+#6 4.990 Reading package lists...
+#6 6.578 Reading package lists...
+#6 8.090 Building dependency tree...
+#6 8.452 Reading state information...
+#6 9.043 The following additional packages will be installed:
+#6 9.045   libv4l-0 libv4l2rds0 libv4lconvert0 python3-wheel
+#6 9.125 The following NEW packages will be installed:
+#6 9.127   libv4l-0 libv4l2rds0 libv4lconvert0 python3-pip python3-wheel v4l-utils
+#6 9.377 0 upgraded, 6 newly installed, 0 to remove and 9 not upgraded.
+#6 9.377 Need to get 2134 kB of archives.
+#6 9.377 After this operation, 9927 kB of additional disk space will be used.
+#6 9.377 Get:1 http://ports.ubuntu.com/ubuntu-ports jammy/main arm64 libv4lconvert0 arm64 1.22.1-2build1 [82.1 kB]
+#6 9.783 Get:2 http://ports.ubuntu.com/ubuntu-ports jammy/main arm64 libv4l-0 arm64 1.22.1-2build1 [44.4 kB]
+#6 9.828 Get:3 http://ports.ubuntu.com/ubuntu-ports jammy/main arm64 libv4l2rds0 arm64 1.22.1-2build1 [17.4 kB]
+#6 9.848 Get:4 http://ports.ubuntu.com/ubuntu-ports jammy-updates/universe arm64 python3-wheel all 0.37.1-2ubuntu0.22.04.1 [32.0 kB]
+#6 9.888 Get:5 http://ports.ubuntu.com/ubuntu-ports jammy-updates/universe arm64 python3-pip all 22.0.2+dfsg-1ubuntu0.7 [1306 kB]
+#6 10.27 Get:6 http://ports.ubuntu.com/ubuntu-ports jammy/universe arm64 v4l-utils arm64 1.22.1-2build1 [652 kB]
+#6 10.56 debconf: delaying package configuration, since apt-utils is not installed
+#6 10.63 Fetched 2134 kB in 1s (1809 kB/s)
+#6 10.68 Selecting previously unselected package libv4lconvert0:arm64.
+#6 10.68 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 38633 files and directories currently installed.)
+#6 10.70 Preparing to unpack .../0-libv4lconvert0_1.22.1-2build1_arm64.deb ...
+#6 10.72 Unpacking libv4lconvert0:arm64 (1.22.1-2build1) ...
+#6 10.78 Selecting previously unselected package libv4l-0:arm64.
+#6 10.79 Preparing to unpack .../1-libv4l-0_1.22.1-2build1_arm64.deb ...
+#6 10.80 Unpacking libv4l-0:arm64 (1.22.1-2build1) ...
+#6 10.86 Selecting previously unselected package libv4l2rds0:arm64.
+#6 10.87 Preparing to unpack .../2-libv4l2rds0_1.22.1-2build1_arm64.deb ...
+#6 10.88 Unpacking libv4l2rds0:arm64 (1.22.1-2build1) ...
+#6 10.93 Selecting previously unselected package python3-wheel.
+#6 10.94 Preparing to unpack .../3-python3-wheel_0.37.1-2ubuntu0.22.04.1_all.deb ...
+#6 10.95 Unpacking python3-wheel (0.37.1-2ubuntu0.22.04.1) ...
+#6 11.00 Selecting previously unselected package python3-pip.
+#6 11.01 Preparing to unpack .../4-python3-pip_22.0.2+dfsg-1ubuntu0.7_all.deb ...
+#6 11.02 Unpacking python3-pip (22.0.2+dfsg-1ubuntu0.7) ...
+#6 11.14 Selecting previously unselected package v4l-utils.
+#6 11.14 Preparing to unpack .../5-v4l-utils_1.22.1-2build1_arm64.deb ...
+#6 11.15 Unpacking v4l-utils (1.22.1-2build1) ...
+#6 11.24 Setting up python3-wheel (0.37.1-2ubuntu0.22.04.1) ...
+#6 11.41 Setting up python3-pip (22.0.2+dfsg-1ubuntu0.7) ...
+#6 12.58 Setting up libv4lconvert0:arm64 (1.22.1-2build1) ...
+#6 12.61 Setting up libv4l2rds0:arm64 (1.22.1-2build1) ...
+#6 12.63 Setting up libv4l-0:arm64 (1.22.1-2build1) ...
+#6 12.66 Setting up v4l-utils (1.22.1-2build1) ...
+#6 12.69 Processing triggers for libc-bin (2.35-0ubuntu3.15) ...
+#6 DONE 18.4s
+
+#7 [3/9] COPY hailort-install/ /usr/local/
+#7 DONE 0.4s
+
+#8 [4/9] RUN ldconfig
+#8 DONE 0.4s
+
+#9 [5/9] COPY wheels/hailort-4.23.0-cp310-cp310-linux_aarch64.whl /tmp/
+#9 DONE 0.2s
+
+#10 [6/9] RUN pip3 install "numpy==1.26.4" /tmp/hailort-4.23.0-cp310-cp310-linux_aarch64.whl && rm /tmp/*.whl
+#10 0.800 Processing /tmp/hailort-4.23.0-cp310-cp310-linux_aarch64.whl
+#10 1.517 Collecting numpy==1.26.4
+#10 1.709   Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (14.2 MB)
+#10 2.484      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.2/14.2 MB 21.9 MB/s eta 0:00:00
+#10 2.549 Collecting netaddr
+#10 2.558   Downloading netaddr-1.3.0-py3-none-any.whl (2.3 MB)
+#10 2.634      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 30.7 MB/s eta 0:00:00
+#10 2.670 Collecting future
+#10 2.679   Downloading future-1.0.0-py3-none-any.whl (491 kB)
+#10 2.697      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 491.3/491.3 KB 32.4 MB/s eta 0:00:00
+#10 2.701 Requirement already satisfied: argcomplete in /usr/lib/python3/dist-packages (from hailort==4.23.0) (1.8.1)
+#10 2.701 Requirement already satisfied: netifaces in /usr/lib/python3/dist-packages (from hailort==4.23.0) (0.11.0)
+#10 2.720 Collecting contextlib2
+#10 2.729   Downloading contextlib2-21.6.0-py2.py3-none-any.whl (13 kB)
+#10 2.904 Installing collected packages: numpy, netaddr, future, contextlib2, hailort
+#10 2.905   Attempting uninstall: numpy
+#10 2.906     Found existing installation: numpy 1.21.5
+#10 2.907     Not uninstalling numpy at /usr/lib/python3/dist-packages, outside environment /usr
+#10 2.907     Can't uninstall 'numpy'. No files were found to uninstall.
+#10 5.570 Successfully installed contextlib2-21.6.0 future-1.0.0 hailort-4.23.0 netaddr-1.3.0 numpy-1.26.4
+#10 5.570 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#10 DONE 6.9s
+
+#11 [7/9] RUN pip3 install "ultralytics==8.4.164" "torch==2.10.0" "torchvision==0.25.0" "onnxruntime==1.23.0" &&     pip3 uninstall -y opencv-python &&     pip3 install --force-reinstall --no-deps "opencv-python-headless==4.11.0.86" &&     pip3 install "numpy==1.26.4"
+#11 1.357 Collecting ultralytics==8.4.164
+#11 1.433   Downloading ultralytics-8.4.164-py3-none-any.whl (1.5 MB)
+#11 1.514      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 19.2 MB/s eta 0:00:00
+#11 1.673 Collecting torch==2.10.0
+#11 1.800   Downloading torch-2.10.0-cp310-cp310-manylinux_2_28_aarch64.whl (146.0 MB)
+#11 22.64      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 146.0/146.0 MB 7.1 MB/s eta 0:00:00
+#11 23.06 Collecting torchvision==0.25.0
+#11 23.17   Downloading torchvision-0.25.0-cp310-cp310-manylinux_2_28_aarch64.whl (2.3 MB)
+#11 23.39      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 10.7 MB/s eta 0:00:00
+#11 23.62 Collecting onnxruntime==1.23.0
+#11 24.05   Downloading onnxruntime-1.23.0-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (15.1 MB)
+#11 26.06      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.1/15.1 MB 7.8 MB/s eta 0:00:00
+#11 26.33 Collecting ultralytics-thop>=2.2.0
+#11 26.34   Downloading ultralytics_thop-2.2.3-py3-none-any.whl (32 kB)
+#11 26.76 Collecting matplotlib>=3.3.0
+#11 26.77   Downloading matplotlib-3.10.9-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (9.6 MB)
+#11 27.05      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.6/9.6 MB 34.1 MB/s eta 0:00:00
+#11 27.25 Collecting opencv-python!=4.13.0.90,>=4.7.0
+#11 27.25   Downloading opencv_python-5.0.0.93-cp37-abi3-manylinux_2_28_aarch64.whl (49.8 MB)
+#11 29.39      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 49.8/49.8 MB 12.8 MB/s eta 0:00:00
+#11 29.55 Collecting filelock>=3.16.1
+#11 29.56   Downloading filelock-4.1.0-py3-none-any.whl (133 kB)
+#11 29.57      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 133.0/133.0 KB 14.0 MB/s eta 0:00:00
+#11 29.63 Collecting requests>=2.23.0
+#11 29.64   Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#11 29.65      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 KB 13.4 MB/s eta 0:00:00
+#11 30.16 Collecting pillow>=7.1.2
+#11 30.17   Downloading pillow-12.3.0-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (6.3 MB)
+#11 30.57      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 15.7 MB/s eta 0:00:00
+#11 30.95 Collecting polars>=0.20.0
+#11 30.96   Downloading polars-2.0.0-py3-none-any.whl (876 kB)
+#11 31.01      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.6/876.6 KB 18.0 MB/s eta 0:00:00
+#11 31.21 Collecting cloudpickle>=3.1.1
+#11 31.22   Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+#11 31.22 Requirement already satisfied: psutil>=5.8.0 in /usr/lib/python3/dist-packages (from ultralytics==8.4.164) (5.9.0)
+#11 31.23 Requirement already satisfied: pyyaml>=5.3.1 in /usr/lib/python3/dist-packages (from ultralytics==8.4.164) (5.4.1)
+#11 31.36 Collecting nvidia-ml-py>=12.0.0
+#11 31.36   Downloading nvidia_ml_py-13.615.71-py3-none-any.whl (58 kB)
+#11 31.37      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.1/58.1 KB 12.2 MB/s eta 0:00:00
+#11 31.37 Requirement already satisfied: numpy>=1.23.0 in /usr/local/lib/python3.10/dist-packages (from ultralytics==8.4.164) (1.26.4)
+#11 31.44 Collecting typing-extensions>=4.10.0
+#11 31.45   Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#11 31.45      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 KB 13.2 MB/s eta 0:00:00
+#11 31.49 Collecting sympy>=1.13.3
+#11 31.50   Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#11 31.84      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 18.5 MB/s eta 0:00:00
+#11 31.92 Collecting fsspec>=0.8.5
+#11 31.94   Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#11 31.95      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 221.7/221.7 KB 16.6 MB/s eta 0:00:00
+#11 32.00 Collecting networkx>=2.5.1
+#11 32.02   Downloading networkx-3.4.2-py3-none-any.whl (1.7 MB)
+#11 32.10      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 20.7 MB/s eta 0:00:00
+#11 32.14 Collecting jinja2
+#11 32.15   Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#11 32.16      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 KB 18.2 MB/s eta 0:00:00
+#11 32.23 Collecting coloredlogs
+#11 32.23   Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+#11 32.24      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.0/46.0 KB 13.2 MB/s eta 0:00:00
+#11 32.24 Requirement already satisfied: packaging in /usr/lib/python3/dist-packages (from onnxruntime==1.23.0) (21.3)
+#11 32.27 Collecting flatbuffers
+#11 32.28   Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+#11 32.73 Collecting protobuf
+#11 32.74   Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_aarch64.whl (344 kB)
+#11 32.76      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 344.2/344.2 KB 20.3 MB/s eta 0:00:00
+#11 32.94 Collecting pyparsing>=3
+#11 32.95   Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+#11 32.96      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.4/126.4 KB 17.5 MB/s eta 0:00:00
+#11 32.98 Collecting cycler>=0.10
+#11 32.98   Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+#11 32.99 Requirement already satisfied: python-dateutil>=2.7 in /usr/lib/python3/dist-packages (from matplotlib>=3.3.0->ultralytics==8.4.164) (2.8.1)
+#11 33.49 Collecting fonttools>=4.22.0
+#11 33.51   Downloading fonttools-4.65.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (5.3 MB)
+#11 33.82      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 17.3 MB/s eta 0:00:00
+#11 34.03 Collecting kiwisolver>=1.3.1
+#11 34.04   Downloading kiwisolver-1.5.1-cp310-cp310-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (1.2 MB)
+#11 34.10      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 21.3 MB/s eta 0:00:00
+#11 34.29 Collecting contourpy>=1.0.1
+#11 34.30   Downloading contourpy-1.3.2-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (312 kB)
+#11 34.32      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 312.1/312.1 KB 20.6 MB/s eta 0:00:00
+#11 35.01 Collecting numpy>=1.23.0
+#11 35.02   Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (14.3 MB)
+#11 35.65      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.3/14.3 MB 23.2 MB/s eta 0:00:00
+#11 35.80 Collecting polars-runtime-32==2.0.0
+#11 35.81   Downloading polars_runtime_32-2.0.0-cp310-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (50.4 MB)
+#11 38.15      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.4/50.4 MB 14.3 MB/s eta 0:00:00
+#11 38.27 Collecting certifi>=2023.5.7
+#11 38.28   Downloading certifi-2026.10.19-py3-none-any.whl (136 kB)
+#11 38.29      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 136.5/136.5 KB 11.5 MB/s eta 0:00:00
+#11 38.33 Collecting idna<4,>=2.5
+#11 38.34   Downloading idna-3.20-py3-none-any.whl (69 kB)
+#11 38.35      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 KB 10.2 MB/s eta 0:00:00
+#11 38.73 Collecting charset_normalizer<4,>=2
+#11 38.74   Downloading charset_normalizer-3.5.2-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (260 kB)
+#11 38.77      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 260.9/260.9 KB 11.8 MB/s eta 0:00:00
+#11 38.84 Collecting urllib3<3,>=1.26
+#11 38.85   Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#11 38.86      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.7/135.7 KB 12.0 MB/s eta 0:00:00
+#11 38.90 Collecting mpmath<1.4,>=1.1.0
+#11 38.91   Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#11 38.95      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 KB 13.4 MB/s eta 0:00:00
+#11 39.01 Collecting humanfriendly>=9.1
+#11 39.03   Downloading humanfriendly-10.0-py2.py3-none-any.whl (86 kB)
+#11 39.03      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 86.8/86.8 KB 27.9 MB/s eta 0:00:00
+#11 39.20 Collecting MarkupSafe>=2.0
+#11 39.21   Downloading markupsafe-3.0.4-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (22 kB)
+#11 40.13 Installing collected packages: nvidia-ml-py, mpmath, flatbuffers, urllib3, typing-extensions, sympy, pyparsing, protobuf, polars-runtime-32, pillow, numpy, networkx, MarkupSafe, kiwisolver, idna, humanfriendly, fsspec, fonttools, filelock, cycler, cloudpickle, charset_normalizer, certifi, requests, polars, opencv-python, jinja2, contourpy, coloredlogs, torch, onnxruntime, matplotlib, ultralytics-thop, torchvision, ultralytics
+#11 46.67   Attempting uninstall: pyparsing
+#11 46.67     Found existing installation: pyparsing 2.4.7
+#11 46.68     Not uninstalling pyparsing at /usr/lib/python3/dist-packages, outside environment /usr
+#11 46.68     Can't uninstall 'pyparsing'. No files were found to uninstall.
+#11 48.19   Attempting uninstall: numpy
+#11 48.19     Found existing installation: numpy 1.26.4
+#11 48.81     Uninstalling numpy-1.26.4:
+#11 49.02       Successfully uninstalled numpy-1.26.4
+#11 73.31 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+#11 73.31 hailort 4.23.0 requires numpy<2, but you have numpy 2.2.6 which is incompatible.
+#11 73.31 Successfully installed MarkupSafe-3.0.4 certifi-2026.10.19 charset_normalizer-3.5.2 cloudpickle-3.1.2 coloredlogs-15.0.1 contourpy-1.3.2 cycler-0.12.1 filelock-4.1.0 flatbuffers-25.12.19 fonttools-4.65.0 fsspec-2026.9.0 humanfriendly-10.0 idna-3.20 jinja2-3.1.6 kiwisolver-1.5.1 matplotlib-3.10.9 mpmath-1.3.0 networkx-3.4.2 numpy-2.2.6 nvidia-ml-py-13.615.71 onnxruntime-1.23.0 opencv-python-5.0.0.93 pillow-12.3.0 polars-2.0.0 polars-runtime-32-2.0.0 protobuf-7.36.2 pyparsing-3.3.3 requests-2.34.2 sympy-1.14.0 torch-2.10.0 torchvision-0.25.0 typing-extensions-4.16.0 ultralytics-8.4.164 ultralytics-thop-2.2.3 urllib3-2.8.0
+#11 73.31 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#11 74.31 Found existing installation: opencv-python 5.0.0.93
+#11 74.34 Uninstalling opencv-python-5.0.0.93:
+#11 74.35   Successfully uninstalled opencv-python-5.0.0.93
+#11 74.36 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#11 75.19 Collecting opencv-python-headless==4.11.0.86
+#11 75.28   Downloading opencv_python_headless-4.11.0.86-cp37-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (29.5 MB)
+#11 76.20      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 29.5/29.5 MB 32.7 MB/s eta 0:00:00
+#11 76.23 Installing collected packages: opencv-python-headless
+#11 76.75 Successfully installed opencv-python-headless-4.11.0.86
+#11 76.75 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#11 78.09 Collecting numpy==1.26.4
+#11 78.17   Downloading numpy-1.26.4-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (14.2 MB)
+#11 78.65      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.2/14.2 MB 31.5 MB/s eta 0:00:00
+#11 79.23 Installing collected packages: numpy
+#11 79.23   Attempting uninstall: numpy
+#11 79.23     Found existing installation: numpy 2.2.6
+#11 79.88     Uninstalling numpy-2.2.6:
+#11 79.89       Successfully uninstalled numpy-2.2.6
+#11 82.12 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+#11 82.12 ultralytics 8.4.164 requires opencv-python!=4.13.0.90,>=4.7.0, which is not installed.
+#11 82.12 Successfully installed numpy-1.26.4
+#11 82.12 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#11 DONE 89.8s
+
+#12 [8/9] RUN python3 -c "import hailo_platform, ultralytics, onnxruntime, cv2, numpy, torch; print('ultralytics', ultralytics.__version__, '| onnxruntime', onnxruntime.__version__, '| cv2', cv2.__version__, '| numpy', numpy.__version__, '| torch', torch.__version__)"
+#12 2.028 WARNING ⚠️ user config directory '/root/.config/Ultralytics' is not writable, using '/tmp/Ultralytics'. Set YOLO_CONFIG_DIR to override.
+#12 2.032 Creating new Ultralytics Settings v0.0.8 file ✅ 
+#12 2.032 View Ultralytics Settings with 'yolo settings' or at '/tmp/Ultralytics/settings.json'
+#12 2.032 Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/usage/settings.
+#12 2.052 [0;93m2026-10-22 10:34:15.538463805 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+#12 2.064 ultralytics 8.4.164 | onnxruntime 1.23.0 | cv2 4.11.0 | numpy 1.26.4 | torch 2.10.0+cpu
+#12 DONE 2.7s
+
+#13 [9/9] RUN echo "source /opt/ros/humble/setup.bash" >> /root/.bashrc
+#13 DONE 0.4s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 41.6s done
+#14 exporting manifest sha256:567723b2dff58df2c13452c8b704034ca1c271e2a0b4aef3f1e01255c20b92de 0.0s done
+#14 exporting config sha256:8d0b62d1e6abe8a6c22b5cc6b29707317d5e842cae0d7d76120a4724791f20d0 0.0s done
+#14 exporting attestation manifest sha256:22a3e8e69040670a839f68a927de488b1cc255812e322ed84a372b32129617c8
+#14 exporting attestation manifest sha256:22a3e8e69040670a839f68a927de488b1cc255812e322ed84a372b32129617c8 0.1s done
+#14 exporting manifest list sha256:910405b93a3be097f9c8647d7e118df0febf144aef254ec3942d024b916e8efa 0.0s done
+#14 naming to docker.io/library/edge-bench:rpi5
+#14 naming to docker.io/library/edge-bench:rpi5 0.0s done
+#14 unpacking to docker.io/library/edge-bench:rpi5
+#14 unpacking to docker.io/library/edge-bench:rpi5 12.5s done
+#14 DONE 54.8s

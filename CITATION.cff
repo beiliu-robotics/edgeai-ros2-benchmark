@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "edgeai-ros2-benchmark"
+type: software
+version: v1.0-thesis
+authors:
+  - family-names: Liu
+    given-names: Bei
+    affiliation: "Jamk University of Applied Sciences"
+license: AGPL-3.0-only
+repository-code: "https://github.com/beiliu-robotics/edgeai-ros2-benchmark"

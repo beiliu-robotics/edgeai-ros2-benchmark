@@ -1,0 +1,56 @@
+{
+ "backend": "ultralytics",
+ "model": "/work/yolov8n_fp16.engine",
+ "conf": 0.25,
+ "min_score": 0.5,
+ "pass": false,
+ "reasons": [
+  "scene2b_640x480.png: below 0.5: [('book', 0.423)]",
+  "scene2b_1280x720.png: below 0.5: [('teddy bear', 0.267)]",
+  "scene2b_1920x1080.png: below 0.5: [('teddy bear', 0.289)]",
+  "class counts differ between images"
+ ],
+ "counts": {
+  "/work/frames/scene2b_640x480.png": {
+   "book": 1
+  },
+  "/work/frames/scene2b_1280x720.png": {
+   "teddy bear": 1
+  },
+  "/work/frames/scene2b_1920x1080.png": {
+   "teddy bear": 1
+  }
+ },
+ "detections": {
+  "/work/frames/scene2b_640x480.png": [
+   [
+    306.75,
+    352.125,
+    235.25,
+    166.125,
+    0.422504723072052,
+    73.0
+   ]
+  ],
+  "/work/frames/scene2b_1280x720.png": [
+   [
+    299.15625,
+    501.0625,
+    239.8125,
+    221.625,
+    0.267408549785614,
+    77.0
+   ]
+  ],
+  "/work/frames/scene2b_1920x1080.png": [
+   [
+    449.671875,
+    753.84375,
+    358.21875,
+    336.75,
+    0.28937116265296936,
+    77.0
+   ]
+  ]
+ }
+}

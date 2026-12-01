@@ -1,0 +1,7 @@
+249500c0d8d90d6e72ffe71c75f992e128e1615fe6fdba5dbd5bb545a457c1dd  thesis-benchmark/power/ina_logger.py|7393|Oct 21 12:17:35 2026
+35ee0fe8da12a57bb0a94f0177b23cb2e18f4edf78a84ccae9a0f8a8ab1cd679  thesis-benchmark/power/run_logger.sh|1627|Oct 26 23:44:35 2026
+8715f8cf53abef7663ff9556f0806e0d61bf6f6d4c304bfabf83939cf52465b2  thesis-benchmark/power/series.py|1836|Oct 27 12:07:11 2026
+4ee03325f86695fb94ee77e54b953095b39803a96b05a8fe75bbd5206daef5e6  thesis-benchmark/sync/ina_logger_v2.py|8438|Oct 23 09:01:30 2026
+01276cbde545a015666fe4045584be502cd19faf0bcb84e669cc46fe784f51f7  thesis-benchmark/sync/ina_sampler_v2/ina_sampler_v2.ino|9027|Oct 23 09:01:30 2026
+1b67204b5f81715383ce4eb79be03fd64c32216fe212c97cfd5a033fd351272f  thesis-benchmark/sync/sync_fit.py|4541|Oct 23 09:01:30 2026
+08872c2ef38e5501030d2f0f383952d9e8db60ec844ae21c63f67294d9991d54  thesis-benchmark/sync/sync_pulse.py|4546|Oct 23 09:01:30 2026

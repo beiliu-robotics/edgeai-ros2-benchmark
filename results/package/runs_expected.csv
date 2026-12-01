@@ -1,0 +1,125 @@
+plan_set,domain,dataset,op,model,res,stress,cadence,clocks,planned_runs
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,640x480,0,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,640x480,1,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,1280x720,0,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,1280x720,1,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,1920x1080,0,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8n,1920x1080,1,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,640x480,0,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,640x480,1,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,1280x720,0,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,1280x720,1,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,1920x1080,0,,default,10
+"Main matrix, other cases",D3,D3_main,OP1,yolov8s,1920x1080,1,,default,10
+"Main matrix, other cases",D3,D3_main,OP2,yolov8n,640x480,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP2,yolov8n,640x480,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP2,yolov8n,1280x720,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP2,yolov8n,1280x720,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP2,yolov8n,1920x1080,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP2,yolov8n,1920x1080,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP2,yolov8s,640x480,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP2,yolov8s,640x480,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP2,yolov8s,1280x720,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP2,yolov8s,1280x720,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP2,yolov8s,1920x1080,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP2,yolov8s,1920x1080,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP3,yolov8n,640x480,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP3,yolov8n,640x480,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP3,yolov8n,1280x720,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP3,yolov8n,1280x720,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP3,yolov8n,1920x1080,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP3,yolov8n,1920x1080,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP3,yolov8s,640x480,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP3,yolov8s,640x480,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP3,yolov8s,1280x720,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP3,yolov8s,1280x720,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP3,yolov8s,1920x1080,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP3,yolov8s,1920x1080,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP4,yolov8n,640x480,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP4,yolov8n,640x480,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP4,yolov8n,1280x720,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP4,yolov8n,1280x720,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP4,yolov8n,1920x1080,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP4,yolov8n,1920x1080,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP4,yolov8s,640x480,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP4,yolov8s,640x480,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP4,yolov8s,1280x720,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP4,yolov8s,1280x720,1,,default,30
+"Main matrix, other cases",D3,D3_main,OP4,yolov8s,1920x1080,0,,default,10
+"Main matrix, key cases",D3,D3_main,OP4,yolov8s,1920x1080,1,,default,30
+Live-camera reference,D3,live,OP1,yolov8n,640x480,0,,default,10
+Live-camera reference,D3,live,OP1,yolov8s,640x480,0,,default,10
+Live-camera reference,D3,live,OP2,yolov8n,640x480,0,,default,10
+Live-camera reference,D3,live,OP2,yolov8s,640x480,0,,default,10
+Live-camera reference,D3,live,OP3,yolov8n,640x480,0,,default,10
+Live-camera reference,D3,live,OP3,yolov8s,640x480,0,,default,10
+Live-camera reference,D3,live,OP4,yolov8n,640x480,0,,default,10
+Live-camera reference,D3,live,OP4,yolov8s,640x480,0,,default,10
+Live camera + load check,D3,live_load,OP2,yolov8n,640x480,1,,default,5
+Live camera + load check,D3,live_load,OP2,yolov8s,640x480,1,,default,5
+Live camera + load check,D3,live_load,OP4,yolov8n,640x480,1,,default,5
+Live camera + load check,D3,live_load,OP4,yolov8s,640x480,1,,default,5
+Locked-clock control,D3,D3_locked,OP1,yolov8n,640x480,0,,locked,10
+Locked-clock control,D3,D3_locked,OP1,yolov8n,640x480,1,,locked,10
+Locked-clock control,D3,D3_locked,OP1,yolov8s,640x480,0,,locked,10
+Locked-clock control,D3,D3_locked,OP1,yolov8s,640x480,1,,locked,10
+Locked-clock control,D3,D3_locked,OP2,yolov8n,640x480,0,,locked,10
+Locked-clock control,D3,D3_locked,OP2,yolov8n,640x480,1,,locked,10
+Locked-clock control,D3,D3_locked,OP2,yolov8s,640x480,0,,locked,10
+Locked-clock control,D3,D3_locked,OP2,yolov8s,640x480,1,,locked,10
+Locked-clock control,D3,D3_locked,OP3,yolov8n,640x480,0,,locked,10
+Locked-clock control,D3,D3_locked,OP3,yolov8n,640x480,1,,locked,10
+Locked-clock control,D3,D3_locked,OP3,yolov8s,640x480,0,,locked,10
+Locked-clock control,D3,D3_locked,OP3,yolov8s,640x480,1,,locked,10
+Locked-clock control,D3,D3_locked,OP4,yolov8n,640x480,0,,locked,10
+Locked-clock control,D3,D3_locked,OP4,yolov8n,640x480,1,,locked,10
+Locked-clock control,D3,D3_locked,OP4,yolov8s,640x480,0,,locked,10
+Locked-clock control,D3,D3_locked,OP4,yolov8s,640x480,1,,locked,10
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,640x480,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,640x480,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,1280x720,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,1280x720,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,1920x1080,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8n,1920x1080,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,640x480,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,640x480,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,1280x720,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,1280x720,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,1920x1080,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP3,yolov8s,1920x1080,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,640x480,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,640x480,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,1280x720,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,1280x720,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,1920x1080,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8n,1920x1080,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,640x480,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,640x480,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,1280x720,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,1280x720,0,gap,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,1920x1080,0,cont,default,5
+"Isolated inference, Jetson",D2,D2,OP4,yolov8s,1920x1080,0,gap,default,5
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,640x480,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,640x480,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,1280x720,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,1280x720,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,1920x1080,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8n,1920x1080,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,640x480,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,640x480,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,1280x720,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,1280x720,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,1920x1080,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP1,yolov8s,1920x1080,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,640x480,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,640x480,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,1280x720,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,1280x720,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,1920x1080,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8n,1920x1080,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,640x480,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,640x480,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,1280x720,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,1280x720,0,gap,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,1920x1080,0,cont,default,3
+"Isolated inference, RPi5",D2,D2,OP2,yolov8s,1920x1080,0,gap,default,3

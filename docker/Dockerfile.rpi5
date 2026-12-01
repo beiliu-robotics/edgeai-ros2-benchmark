@@ -1,0 +1,36 @@
+# RPi5 image for the pipeline: ROS 2 Humble (Ubuntu 22.04, Python 3.10, arm64) + HailoRT 4.23.0 built from source
+# + Ultralytics / ONNX Runtime (CPU) with the same Ultralytics, numpy and OpenCV versions as the Jetson image.
+#
+# Build context = a small folder containing  hailort-install/  (cmake --install --prefix output)  and
+# wheels/hailort-4.23.0-cp310-cp310-linux_aarch64.whl   (see README "RPi5").
+# HailoRT user space must match the host driver: driver 4.23.0 (hailo_pci), firmware 4.23.0.
+FROM ros:humble-ros-base
+
+ENV DEBIAN_FRONTEND=noninteractive PIP_NO_CACHE_DIR=1 PIP_ROOT_USER_ACTION=ignore
+
+RUN apt-get update && apt-get install -y --no-install-recommends python3-pip v4l-utils && \
+    rm -rf /var/lib/apt/lists/*
+
+# HailoRT libraries and python binding
+COPY hailort-install/ /usr/local/
+RUN ldconfig
+COPY wheels/hailort-4.23.0-cp310-cp310-linux_aarch64.whl /tmp/
+RUN pip3 install "numpy==1.26.4" /tmp/hailort-4.23.0-cp310-cp310-linux_aarch64.whl && rm /tmp/*.whl
+
+# Versions of the Jetson image (pip list, 2026-10-22): ultralytics 8.4.164, torch 2.10.0, torchvision 0.25.0,
+# numpy 1.26.4, opencv-python-headless 4.11.0.86, onnxruntime-gpu 1.23.0 (here: CPU build of the same version)
+# onnx / onnxslim pinned too (Jetson: onnx 1.22.0, onnxslim 0.1.96). Without them Ultralytics "AutoUpdate" pip-installs onnx at
+# run time and drags numpy up to 2.x, which breaks hailort (needs numpy<2). YOLO_AUTOINSTALL=false stops any run-time pip.
+ENV YOLO_AUTOINSTALL=false
+RUN pip3 install "ultralytics==8.4.164" "torch==2.10.0" "torchvision==0.25.0" "onnxruntime==1.23.0" \
+        "onnx==1.22.0" "onnxslim==0.1.96" && \
+    pip3 uninstall -y opencv-python && \
+    pip3 install --force-reinstall --no-deps "opencv-python-headless==4.11.0.86" && \
+    pip3 install "numpy==1.26.4"
+
+# fail the build early if something does not import (no device needed for these imports)
+RUN python3 -c "import hailo_platform, ultralytics, onnxruntime, cv2, numpy, torch; \
+print('ultralytics', ultralytics.__version__, '| onnxruntime', onnxruntime.__version__, '| cv2', cv2.__version__, \
+'| numpy', numpy.__version__, '| torch', torch.__version__)"
+
+RUN echo "source /opt/ros/humble/setup.bash" >> /root/.bashrc

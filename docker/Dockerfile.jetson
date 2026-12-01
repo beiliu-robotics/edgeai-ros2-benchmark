@@ -1,0 +1,16 @@
+# Jetson (JetPack 6) image for the pipeline: Ultralytics + TensorRT from the Ultralytics image, plus ROS 2 Humble.
+# Base image pinned by the digest recorded in the project summary (Section 6.2).
+FROM ultralytics/ultralytics@sha256:e7c85bb559973247321624724fc89759a665a102f011fe4a70ce2728c2fbc850
+
+# build time only: without this, apt asks for the time zone (tzdata) and the build waits for input forever
+ARG DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends curl gnupg2 lsb-release ca-certificates && \
+    curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg && \
+    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" \
+        > /etc/apt/sources.list.d/ros2.list && \
+    apt-get update && apt-get install -y --no-install-recommends ros-humble-ros-base v4l-utils && \
+    rm -rf /var/lib/apt/lists/*
+
+# ROS environment for every shell
+RUN echo "source /opt/ros/humble/setup.bash" >> /root/.bashrc

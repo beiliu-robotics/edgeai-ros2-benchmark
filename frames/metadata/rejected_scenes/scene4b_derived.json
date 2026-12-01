@@ -1,0 +1,31 @@
+{
+ "created_utc": "2026-11-04T11:36:57Z",
+ "method": "option B (derived from one capture)",
+ "source": {
+  "file": "scene4_1920x1080.png",
+  "sha256": "9fe6ed0b7b7378d2584bfdbad1f4741bcf0f6a0bfae037c0e27d424f20771cb2"
+ },
+ "frames": [
+  {
+   "file": "scene4b_1920x1080.png",
+   "size": "1920x1080",
+   "how": "copy of the source",
+   "sha256": "9fe6ed0b7b7378d2584bfdbad1f4741bcf0f6a0bfae037c0e27d424f20771cb2",
+   "bytes": 2225545
+  },
+  {
+   "file": "scene4b_1280x720.png",
+   "size": "1280x720",
+   "how": "resize 1920x1080 -> 1280x720, INTER_AREA",
+   "sha256": "79fbc8028a51f4d06407f24c4bddb7c44b12db9c50ef361038a1fb856efa3bee",
+   "bytes": 1104939
+  },
+  {
+   "file": "scene4b_640x480.png",
+   "size": "640x480",
+   "how": "crop x=240..1679 (1440x1080, central 4:3) -> resize 640x480, INTER_AREA",
+   "sha256": "0a7a0c1f461de04faade5a517121eb1456df0b175ec64caf595430721b5cb580",
+   "bytes": 429239
+  }
+ ]
+}

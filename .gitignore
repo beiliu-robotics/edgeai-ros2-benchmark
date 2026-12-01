@@ -1,0 +1,13 @@
+*.pt
+*.onnx
+*.engine
+*.hef
+*.bag
+*.db3
+raw/
+runs/
+__pycache__/
+*.pyc
+.DS_Store
+._*
+config.local.sh

@@ -1,0 +1,209 @@
+e8f53aa40e368b3840c58506d1e51658d43afeb53f1de80bcb281e26ed00857b  work/a13/scripts/coco_eval.py
+38eea5a62cb6e95cbac58ada8016076759068ee078e920d6333e97edbe3e3cda  work/a13/scripts/coco_infer.py
+6ebb23b0ead4dbb267d8bc0f3d5c4cbfce22f417840145da657e0a211d442824  work/a13/scripts/coco_subset.py
+367ea175ff4cb1f0f4dd58ceb3f9ccaca6734be594cb716d196ea24af305e3b6  work/bench_merge.py
+35bdc257dae283d33b218135ad93c4279852d0a4c87d8c7a28962efd0f4f725d  work/bench_merge2.py
+077af68b81859e5d7f9ae5c32d42785a5db7c606b87b242510fde50a2a0ad98c  work/bench_runner.py
+52928e7881b4eaa4cd15c019a6d4c044116c2473de3ac17102b76f87e6e4c6cf  work/build_engine.py
+377ecf300e1d128f55e68e8efa27249a0acd9d3eee81a737598bcc28a8351619  work/build_engine.sh
+8efe91ad6966c61b2fe957c339269a37dcb73f984dec212bd16543b5c402749d  work/build_fp16/yolov8n/build_20261027_1506.log
+a2e9c4674cb2a41c944cbb29653ebaa47669c7b9140a6cb17e2b4633d9e7e88e  work/build_fp16/yolov8n/engine_build_yolov8n_fp16.json
+7299c91a540a0621117dd97627fc3700f4e77dc93f2d5af3e214a43444218c99  work/build_fp16/yolov8s/build_20261027_1458.log
+6895ef5568e8291f30f6ae0f3ca79797e007ca24bad8797cedc7eb23eaed23b3  work/build_fp16/yolov8s/engine_build_yolov8s_fp16.json
+c52a576e06dd9e876a17f8c16d9a1d92448f34f63b5d1c600a49bd6c8f337314  work/check_trt.py
+89890d5c9280b160ca123add8853c4c87c7f19d3119e234188559333b732c5fd  work/check_ultra.py
+c22256e99784915a3f7d208bca1660b4b46bd36c22139ba298099d4dc8907145  work/clock_sampler.py
+d93067fc4b2aa330dc49fa446d62a072efc465f578d85b517af975e7b7d354c4  work/compare_engines.py
+8c3b88db4be71f8121d1dca77cbe1f49109dac188873fabd9d7cedca768f8295  work/diag_yolov8s.py
+a2cb0a6f24bbfafb0415ef7c9300b512891e58fafd594fe7b072564a663b69e4  work/domain2_bench.py
+12594e2dc1958074e0ea5ea5cb66f045cc00e139fbd5c00775811cc96b7956bd  work/frames/scene10_frames.json
+0f7dae4048fd2c5dfb931fb841b3009b34a736b0b68beb3c9fae37d2339a2f20  work/frames/scene10b_check_jetson_yolov8n.json
+2ba2ee89831c509d25f83596c0b883179217377a5b0185097f21b3f8c641769b  work/frames/scene10b_check_jetson_yolov8s.json
+4090c12cae24dccd3792ede32efe17e11bc40f721cb79c7f0bf8862805d5f428  work/frames/scene10b_derived.json
+d45e20eb993a756ff9daf1845ece2927293eb1b3a8b54adcf2f5c39ac43a81dd  work/frames/scene1_frames.json
+655f7e6aa1be0dba67323bf8641d1a4c3f4feba5c7c70fa872bd7c11a55ebe8d  work/frames/scene2_frames.json
+ca99393f767656e34f4d503fc3e3a07d315903a6c94f44cbd5499771cca7058f  work/frames/scene2b_check_jetson_yolov8n.json
+70f4828c705592893766a66a718cceda16e9109b30ebea045597abbd317c4c3f  work/frames/scene2b_check_jetson_yolov8s.json
+d2c34640655da1453fb51bd0930fc60069fa4d230ad48c96ae0ff533cfbcfba3  work/frames/scene2b_derived.json
+84e4aca38dbf344ea5fd8ae30d7494de24f991fab4e3e2a373a17a85275de7e4  work/frames/scene3_frames.json
+9db6520e995ace53facd1387104ec8d2e402f442feb9ecc71e8c6717130fccf6  work/frames/scene3b_check_jetson_yolov8n.json
+c4e1e2ce093c9a28f9c0fcf68602a0753056143564fe45338f14afc7c69e1783  work/frames/scene3b_check_jetson_yolov8s.json
+d419d2ffeedaa69fbca84d828a7162edc710f25a30c9bf515b8e818cf124dd1b  work/frames/scene3b_derived.json
+cb9ce7d180d44e78e1a67ea57eb0996583b447c8b93013ca6166eaf474d2925d  work/frames/scene4_frames.json
+ddb647ab13c39d60c4c4b9120aa9d66b394f77d9cb84690f84d18419537fab55  work/frames/scene4b_check_jetson_yolov8n.json
+64f7889039b06dba230905abc95f889d822bb3eea3b17bcc3a1af348615ecc58  work/frames/scene4b_check_jetson_yolov8s.json
+a024090ab640d85243780d399a40814af33de18a4bb46ab1f08c3eb8fee5ad12  work/frames/scene4b_derived.json
+f3fa2a758d47b7872690edebefa47fece201aee714bfbd5a0b6dcddd391efc31  work/frames/scene5_frames.json
+ed28df5968559655257a2611427e840738bf5f6c95474a2898d17c6331bd3ede  work/frames/scene5b_check_jetson_yolov8n.json
+e22e720ee1f3ddb1a70b0c9e7805406ce499341a217c9b41b65cc8fbb5ed6ad7  work/frames/scene5b_check_jetson_yolov8s.json
+b8cb13ba9a06b3f089af3e865a54fe36cdae060b28ed4e70139280d8a3e9eaef  work/frames/scene5b_derived.json
+b57c06f81a37456ec2cb4af96c8bc558c0a73b5d857771493f82a96a85f773f7  work/frames/scene6_frames.json
+f72173e0310f85797372d85586d6e794f31e639519ac8e4ac33a54717b1b6b9e  work/frames/scene6b_check_jetson_yolov8n.json
+4ec128218076d3d863edbb0d1dfcadd7e126ced12a36367d824f71404c37690d  work/frames/scene6b_check_jetson_yolov8s.json
+176d0f0798f1387704728890bcd8b821f496c1047488f784e61d4c458d7b8438  work/frames/scene6b_derived.json
+d0c765c29ef9c6b46dcdeefe0f1b02cc71ccefb7fee62823b5d0f01b13877e30  work/frames/scene7_frames.json
+0e52fa2f6edaa17175c4642ea4f297ac13f95042860d9fcc0777dd7fa367d247  work/frames/scene7b_check_jetson_yolov8n.json
+345ec9ba07ed4570789673162467d3acdf01a1c6d9bfed67fe17851477c45b1d  work/frames/scene7b_check_jetson_yolov8s.json
+7e0471acc3b8d197dc1fddbd19986bec774e4847448bffabf9c2e7e2291d46a8  work/frames/scene7b_derived.json
+e48fce6468c581c883379c9ea1189c1546e5901b8be83886cc3ab2d3cbdd1290  work/frames/scene8_frames.json
+f504a918104a77658ed69cdb31664dd2241d63d68a0f87801ad60b088af90b8a  work/frames/scene8b_check_jetson_yolov8n.json
+cf4bb6e9d55c230e627e5e5f9f22ff1445839fe34e04623615f064910ecd533b  work/frames/scene8b_check_jetson_yolov8s.json
+1a6ae38e54e35b21d9c4a82f48ae59a310d7116b99e2c3101b23859cc3afba10  work/frames/scene8b_derived.json
+f62944fc08bcec7c2eaa45e1a33293cb0a20fe9436a01f60028d823cca69a5ee  work/frames/scene9_frames.json
+746f4ccd39085f823c113d9fbae8d03d0c7423ce2ab574ff5415a86e28ae61e2  work/frames/scene9b_check_jetson_yolov8n.json
+040c360167f1b8829a5664babcafcb9419b68dffe374e8daa29b853d1913e83d  work/frames/scene9b_check_jetson_yolov8s.json
+f1ebd7b9b914e6415712519c3c30915f8baf752993da17dae72870c18f647db9  work/frames/scene9b_derived.json
+b3a30eadfe66ca5a1601af1f5dd7cc5cf0994d74517f91800616b221be86e881  work/frames/trial/trial_g0_frames.json
+dffa2a97a13d990e341dad962aaae3a4a35b3950cc59d41b843fad46794397d2  work/gov_react.py
+3058cef287095e3139a6e593f6ef8f0e0456ee86cb3599f9b9a87367d0b6395a  work/gpu_freq_sampler.py
+339dda81f37daa460928f9a6157cc938c04b8e5d17f91e660ebb650c06669a2c  work/idle_locked.sh
+4c986f6b68884433ab230736222305102a435b76cf4bba565ca7ac139dd3e141  work/merge_diag.py
+8ac293a041ff0f715eab53bc32ca32dcc5844971f89e368f86077de3ebf98ae5  work/patch_cpuid.py
+a275700b4975c233f7d4b0dbcbb15b76139092fde8ceb8aed4260e369a56cb08  work/pipeline/Dockerfile.jetson
+140cd57a79c4475fae9f1da58a0d86887a04c23d4b593f4d98830c7ad022e63b  work/pipeline/Dockerfile.rpi5
+0740dbb5371a740f1af414ecdf2537c1943f1cec5d124b7d8c3cc867c7ec7c11  work/pipeline/analyze_run.py
+335a4ed3f739c5857452f5b7da9128d9686f2e2e4be0e33a1a749d34487c2a87  work/pipeline/batch_jetson.sh
+47f772fc0f4acb390e66003573126040ca241983493f543d45bc6cdcc0ce4c73  work/pipeline/bench_infer.py
+871dbdf96ab556cba5d74b18bbd5bfe879673d8aa9ef297e653b547972b0c804  work/pipeline/camera_node.py
+bb6d734c42fcb300dd84cc2e47db4af9a45970afeb28dbcde1de3c77407d5873  work/pipeline/capture_frames.py
+64b363b2afe4515e8d236abfc6a67afb123cfc632957786712f30f0ce045782d  work/pipeline/check_crosstalk.py
+38eea5a62cb6e95cbac58ada8016076759068ee078e920d6333e97edbe3e3cda  work/pipeline/coco_infer.py
+1cfb426b91d0fb6343825df41b2fc65240fa3fe31147ba8ebd30b45b09499afc  work/pipeline/common.py
+2dd9d2152501f8080aa5f3fe7610be7a590778cf0cda5a6481bcd8b85a813b6b  work/pipeline/control_node.py
+676eb068cef095342de04a9e3eda8451d90258e99e440822cf0dbf2ddd37deae  work/pipeline/dds_probe.py
+c91cc465d2a40d9f0e8144dc733319d8480b21dad7164a8830c1025391ffa4bb  work/pipeline/decision_node.py
+d1bafb5ab6d89317e39265e7fd3d15cfc8844790f0905cd93e6a8818b51ac156  work/pipeline/derive_frames.py
+2a7b27d071d1f5ae2ec082396df9ef48d22b2dc01bf6a1c1cb70ecd4de1bd585  work/pipeline/det_check.py
+0ec27a52746c851c51643a16b3d9915076534146fa77025a39dc9ae4ae6bed5d  work/pipeline/fps_check.sh
+804e7aaa2fef87ddec7548599ec6c5989a75e746b91a5caea273f8f6a247b25d  work/pipeline/frame_check.py
+e139bafad8163a69cecd3bc9ef4da3109b5c49c7725d0cebd70ec8136fa49ba7  work/pipeline/freq_logger.py
+ee34365482d97fbae5c584a1ae84b7f91b38c3c076c72882a8d7112751f38b99  work/pipeline/freq_summary.py
+76fc70032836e16ef97c668e80c0cd27d1e19784a3225442c24ceff8e9bf8888  work/pipeline/go_round.sh
+880b27fe1d9e30c81ce0308b56e83a1033b4f7d721a2b9d3d7be729948159bc0  work/pipeline/hailo_backend.py
+d48bf36c802521805c9617ef4931dfb50783499227270d531abae69bfe91602b  work/pipeline/hailo_selftest.py
+4e56b007bb7d3a95fb7ab881c1f236cb5de3033904bf18f4097f74a4275ed36a  work/pipeline/live_check.py
+a0cd0c1cd77249b894ec75e388db6e5c5bd49e2e5e29c40588831daf484b7f68  work/pipeline/perception_node.py
+158aa5e330df5f9359682ca379a1140dcbc7587e55ccb4b7de24d433a1e2cd6b  work/pipeline/round_jetson.sh
+43abcdebdc0873d93385116b7a9823ff82063670bab8e843359e793d451e2e32  work/pipeline/run_pipeline.py
+4b69d7b0b6d30ca9cb79eb6cdb117c1bbd8aae758a201d50fd9287390785fc45  work/pipeline/runner_jetson.sh
+4cedef340e34c5e8f1cab66dcee2040461fc157d8eb6fd33d0709cc3c13af44e  work/pipeline/summarize_runs.py
+85186a69fd94c983b6e6622f6c0a0534f6463769459a6ff2fb0d03253effcd45  work/pipeline/trial_jetson.sh
+b3767df30935a3b7eb424251c6f16795c5ad25ae29167d1b2ec4a7ba0da9c60e  work/pipeline_v1f_backup/Dockerfile.jetson
+140cd57a79c4475fae9f1da58a0d86887a04c23d4b593f4d98830c7ad022e63b  work/pipeline_v1f_backup/Dockerfile.rpi5
+9f6862f9f9ce4b6d7e42ad8729ed7afeaa5d87a012d763481227f7db1fd956a1  work/pipeline_v1f_backup/analyze_run.py
+afdad5611c77dc472d6e663ac8fc74c61c061738d300055f77bcdba6880f16fe  work/pipeline_v1f_backup/camera_node.py
+1cfb426b91d0fb6343825df41b2fc65240fa3fe31147ba8ebd30b45b09499afc  work/pipeline_v1f_backup/common.py
+2dd9d2152501f8080aa5f3fe7610be7a590778cf0cda5a6481bcd8b85a813b6b  work/pipeline_v1f_backup/control_node.py
+c91cc465d2a40d9f0e8144dc733319d8480b21dad7164a8830c1025391ffa4bb  work/pipeline_v1f_backup/decision_node.py
+880b27fe1d9e30c81ce0308b56e83a1033b4f7d721a2b9d3d7be729948159bc0  work/pipeline_v1f_backup/hailo_backend.py
+d48bf36c802521805c9617ef4931dfb50783499227270d531abae69bfe91602b  work/pipeline_v1f_backup/hailo_selftest.py
+a0cd0c1cd77249b894ec75e388db6e5c5bd49e2e5e29c40588831daf484b7f68  work/pipeline_v1f_backup/perception_node.py
+35c2333dad5f80c37791d4a279ede2930030cac7ed14e167e48aaab396e7a057  work/pipeline_v1f_backup/run_pipeline.py
+ef6cae751fb9f83bda2c7f3bf9dcb30c273fde032b3805450598e0448d3e5e75  work/soak01.sh
+648f6d238405f91085775a54de41068577565c999c443817b4241b6d880672c6  work/summarize.py
+08872c2ef38e5501030d2f0f383952d9e8db60ec844ae21c63f67294d9991d54  work/sync_pulse.py
+---
+work/a13/scripts/coco_eval.py|2470|2026-11-08 09:31:21.000000000 +0200
+work/a13/scripts/coco_infer.py|4595|2026-11-08 09:31:21.000000000 +0200
+work/a13/scripts/coco_subset.py|2728|2026-11-08 09:31:21.000000000 +0200
+work/bench_merge.py|1765|2026-10-11 23:48:21.331298371 +0300
+work/bench_merge2.py|1753|2026-10-12 00:09:42.328766339 +0300
+work/bench_runner.py|4435|2026-10-12 00:17:32.436155950 +0300
+work/build_engine.py|2693|2026-10-27 14:57:39.050486359 +0200
+work/build_engine.sh|2099|2026-10-27 14:57:23.586221636 +0200
+work/build_fp16/yolov8n/build_20261027_1506.log|5557|2026-10-27 15:13:44.693518187 +0200
+work/build_fp16/yolov8n/engine_build_yolov8n_fp16.json|2640|2026-10-27 15:13:42.665442722 +0200
+work/build_fp16/yolov8s/build_20261027_1458.log|5563|2026-10-27 15:06:16.956977765 +0200
+work/build_fp16/yolov8s/engine_build_yolov8s_fp16.json|2641|2026-10-27 15:06:14.844856168 +0200
+work/check_trt.py|186|2026-10-27 14:45:36.609937519 +0200
+work/check_ultra.py|469|2026-10-27 14:40:58.287707487 +0200
+work/clock_sampler.py|3106|2026-10-12 00:09:18.179954229 +0300
+work/compare_engines.py|1667|2026-10-27 14:57:55.894774695 +0200
+work/diag_yolov8s.py|1480|2026-10-11 22:18:11.971495667 +0300
+work/domain2_bench.py|3507|2026-09-30 12:20:04.481406641 +0300
+work/frames/scene10_frames.json|2205|2026-11-04 21:06:29.264554443 +0200
+work/frames/scene10b_check_jetson_yolov8n.json|1458|2026-11-04 21:07:01.337561329 +0200
+work/frames/scene10b_check_jetson_yolov8s.json|1480|2026-11-04 21:06:44.985048501 +0200
+work/frames/scene10b_derived.json|916|2026-11-04 21:06:30.248585400 +0200
+work/frames/scene1_frames.json|2198|2026-10-29 22:11:57.918138717 +0200
+work/frames/scene2_frames.json|2199|2026-11-04 12:27:02.940630654 +0200
+work/frames/scene2b_check_jetson_yolov8n.json|1010|2026-11-04 12:30:32.271393730 +0200
+work/frames/scene2b_check_jetson_yolov8s.json|1636|2026-11-04 12:30:15.730865951 +0200
+work/frames/scene2b_derived.json|912|2026-11-04 12:27:03.920662797 +0200
+work/frames/scene3_frames.json|2204|2026-11-04 13:25:45.411619660 +0200
+work/frames/scene3b_check_jetson_yolov8n.json|1105|2026-11-04 13:26:17.492613524 +0200
+work/frames/scene3b_check_jetson_yolov8s.json|1356|2026-11-04 13:26:01.092105464 +0200
+work/frames/scene3b_derived.json|912|2026-11-04 13:25:46.387649900 +0200
+work/frames/scene4_frames.json|2204|2026-11-04 13:36:56.968395630 +0200
+work/frames/scene4b_check_jetson_yolov8n.json|1310|2026-11-04 13:37:29.033386640 +0200
+work/frames/scene4b_check_jetson_yolov8s.json|1328|2026-11-04 13:37:12.656880510 +0200
+work/frames/scene4b_derived.json|912|2026-11-04 13:36:57.944425796 +0200
+work/frames/scene5_frames.json|2202|2026-11-04 13:45:43.936677194 +0200
+work/frames/scene5b_check_jetson_yolov8n.json|1544|2026-11-04 13:46:15.993667399 +0200
+work/frames/scene5b_check_jetson_yolov8s.json|1601|2026-11-04 13:45:59.629161920 +0200
+work/frames/scene5b_derived.json|912|2026-11-04 13:45:44.908707219 +0200
+work/frames/scene6_frames.json|2203|2026-11-04 14:00:39.916348575 +0200
+work/frames/scene6b_check_jetson_yolov8n.json|1348|2026-11-04 14:01:12.009339636 +0200
+work/frames/scene6b_check_jetson_yolov8s.json|1119|2026-11-04 14:00:55.584832433 +0200
+work/frames/scene6b_derived.json|912|2026-11-04 14:00:40.892378716 +0200
+work/frames/scene7_frames.json|2202|2026-11-04 14:08:35.104854831 +0200
+work/frames/scene7b_check_jetson_yolov8n.json|1136|2026-11-04 14:09:07.177952298 +0200
+work/frames/scene7b_check_jetson_yolov8s.json|1124|2026-11-04 14:08:50.837393786 +0200
+work/frames/scene7b_derived.json|912|2026-11-04 14:08:36.080888303 +0200
+work/frames/scene8_frames.json|2201|2026-11-04 19:09:08.182543202 +0200
+work/frames/scene8b_check_jetson_yolov8n.json|1519|2026-11-04 19:09:41.903753157 +0200
+work/frames/scene8b_check_jetson_yolov8s.json|1468|2026-11-04 19:09:25.306671941 +0200
+work/frames/scene8b_derived.json|912|2026-11-04 19:09:09.174544592 +0200
+work/frames/scene9_frames.json|2199|2026-11-04 19:15:11.223836267 +0200
+work/frames/scene9b_check_jetson_yolov8n.json|1464|2026-11-04 19:15:43.392335277 +0200
+work/frames/scene9b_check_jetson_yolov8s.json|1473|2026-11-04 19:15:26.904081636 +0200
+work/frames/scene9b_derived.json|912|2026-11-04 19:15:12.203851742 +0200
+work/frames/trial/trial_g0_frames.json|2206|2026-10-29 22:39:51.330384615 +0200
+work/gov_react.py|1403|2026-10-15 23:55:46.513514004 +0300
+work/gpu_freq_sampler.py|1424|2026-10-11 23:00:02.046085558 +0300
+work/idle_locked.sh|534|2026-10-27 23:09:37.117807142 +0200
+work/merge_diag.py|1519|2026-10-11 22:28:55.474108877 +0300
+work/patch_cpuid.py|767|2026-10-12 00:17:32.404154923 +0300
+work/pipeline/Dockerfile.jetson|1152|2026-10-22 20:00:07.000000000 +0300
+work/pipeline/Dockerfile.rpi5|2207|2026-10-22 13:46:49.000000000 +0300
+work/pipeline/analyze_run.py|7253|2026-10-22 23:39:03.406472452 +0300
+work/pipeline/batch_jetson.sh|3576|2026-10-27 21:28:59.025374423 +0200
+work/pipeline/bench_infer.py|6067|2026-11-07 23:20:52.186290957 +0200
+work/pipeline/camera_node.py|7851|2026-10-26 08:52:08.422090756 +0200
+work/pipeline/capture_frames.py|5891|2026-11-04 12:19:53.437874505 +0200
+work/pipeline/check_crosstalk.py|2151|2026-10-23 11:07:19.108016365 +0300
+work/pipeline/coco_infer.py|4595|2026-11-08 18:35:31.833124874 +0200
+work/pipeline/common.py|2472|2026-10-20 11:55:48.000000000 +0300
+work/pipeline/control_node.py|2140|2026-10-20 11:55:48.000000000 +0300
+work/pipeline/dds_probe.py|7567|2026-11-07 23:20:52.198291343 +0200
+work/pipeline/decision_node.py|2289|2026-10-20 11:55:48.000000000 +0300
+work/pipeline/derive_frames.py|3118|2026-11-04 12:19:53.445874796 +0200
+work/pipeline/det_check.py|312|2026-10-29 21:33:08.221199428 +0200
+work/pipeline/fps_check.sh|669|2026-11-08 02:03:31.493177780 +0200
+work/pipeline/frame_check.py|5324|2026-11-04 12:19:53.453875088 +0200
+work/pipeline/freq_logger.py|6170|2026-10-22 22:14:35.000000000 +0300
+work/pipeline/freq_summary.py|2140|2026-11-06 10:51:22.959963974 +0200
+work/pipeline/go_round.sh|754|2026-11-05 14:21:16.820353128 +0200
+work/pipeline/hailo_backend.py|5056|2026-10-22 13:39:41.000000000 +0300
+work/pipeline/hailo_selftest.py|2566|2026-10-22 12:30:25.000000000 +0300
+work/pipeline/live_check.py|2919|2026-11-08 01:40:23.609129449 +0200
+work/pipeline/perception_node.py|5573|2026-10-22 13:39:41.000000000 +0300
+work/pipeline/round_jetson.sh|1610|2026-11-05 14:21:16.840353772 +0200
+work/pipeline/run_pipeline.py|10042|2026-10-26 08:52:01.616692303 +0200
+work/pipeline/runner_jetson.sh|9031|2026-11-08 02:12:34.331826157 +0200
+work/pipeline/summarize_runs.py|4684|2026-10-23 09:08:39.492457348 +0300
+work/pipeline/trial_jetson.sh|776|2026-11-04 21:42:18.361691126 +0200
+work/pipeline_v1f_backup/Dockerfile.jetson|1044|2026-10-22 20:10:18.724719371 +0300
+work/pipeline_v1f_backup/Dockerfile.rpi5|2207|2026-10-22 13:46:49.000000000 +0300
+work/pipeline_v1f_backup/analyze_run.py|3377|2026-10-22 13:39:41.000000000 +0300
+work/pipeline_v1f_backup/camera_node.py|5242|2026-10-22 13:51:24.000000000 +0300
+work/pipeline_v1f_backup/common.py|2472|2026-10-20 11:55:48.000000000 +0300
+work/pipeline_v1f_backup/control_node.py|2140|2026-10-20 11:55:48.000000000 +0300
+work/pipeline_v1f_backup/decision_node.py|2289|2026-10-20 11:55:48.000000000 +0300
+work/pipeline_v1f_backup/hailo_backend.py|5056|2026-10-22 13:39:41.000000000 +0300
+work/pipeline_v1f_backup/hailo_selftest.py|2566|2026-10-22 12:30:25.000000000 +0300
+work/pipeline_v1f_backup/perception_node.py|5573|2026-10-22 13:39:41.000000000 +0300
+work/pipeline_v1f_backup/run_pipeline.py|8373|2026-10-22 12:30:48.000000000 +0300
+work/soak01.sh|1118|2026-10-27 22:30:41.958919656 +0200
+work/summarize.py|1506|2026-10-12 00:10:49.142999305 +0300
+work/sync_pulse.py|4546|2026-10-28 10:37:34.660065033 +0200
